@@ -471,6 +471,10 @@
   "hash": "296116e72b1486898651e9c286529ca62fb66bed",
   "date": "2026-10-07"
  },
+ "https://setlog.net/fencely-terms": {
+  "hash": "a0760b2b8344a83b3e10c761f7259a259663dd93",
+  "date": "2026-12-08"
+ },
  "https://setlog.net/fr/guides/fractionne-test-vma": {
   "hash": "e21f9754535504bb73609b532aae7990d4fc1f01",
   "date": "2026-10-25"
@@ -568,12 +572,12 @@
   "date": "2026-10-25"
  },
  "https://setlog.net/privacy": {
-  "hash": "395c86b99a67234e39ca682661f0fb76ae5d3c98",
-  "date": "2026-11-26"
+  "hash": "8ec9482c087d2f9d867838feb96180f565fa4cc9",
+  "date": "2026-12-08"
  },
  "https://setlog.net/support": {
-  "hash": "f074c7e5d5f07a0ce5baf2a4dba899e9c7db2958",
-  "date": "2026-10-25"
+  "hash": "95a216622388e67d49c3202b99573d227cd8ff06",
+  "date": "2026-12-08"
  },
  "https://setlog.net/terms": {
   "hash": "5038987b0ceb57513a9bf0906df2b05249eca7fc",
