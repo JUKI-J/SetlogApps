@@ -1,0 +1,213 @@
+{
+  "locale": "en",
+  "title": "Silent Movie Filter & Old Film Camera - film1900",
+  "description": "Turn photos and videos into silent-era film on iPhone: three black-and-white looks, title cards and ragtime piano. Everything is processed on your device.",
+  "h1": "An old film camera that makes today's video look a hundred years old",
+  "tagline": "Today's video, a hundred years old.",
+  "summary": [
+    "film1900 is an old film camera and silent movie filter for iPhone. It gives photos and videos the look of early cinema: black-and-white and sepia tones, drifting grain, scratches and dust, a flickering lamp and the quick motion of a hand-cranked camera.",
+    "It is made for people who post short videos and want them to stand apart, and for anyone who likes the feel of a reel found in an attic. You can shoot with a live old-film viewfinder, turn one photo into an old photograph, or join photos or a video into a finished film.",
+    "Everything is processed on the iPhone. There is no account, no server and no analytics, and the app can only add to your photo library."
+  ],
+  "overview": [
+    "Most video filters change the colour and stop there. Film from the silent era looks old for more reasons than tone: the grain moves from frame to frame, the lamp flickers, the frame weaves in the gate, dust and scratches pass by, and people move a little too fast because the camera was cranked by hand. film1900 sets all of these together, so a clip shot this morning plays like something from a hundred years ago.",
+    "There are three ways to start. Shoot opens a camera with an old-film viewfinder, so you see the look while you frame the shot. Make a photo turns one picture into an old photograph. Make a video joins 1 to 20 photos, or takes one video, and gives you a finished film with title cards and music.",
+    "The editor plays the finished piece as it will be saved, with the speed, the title cards and the music included. What you see in the preview is what ends up in the file."
+  ],
+  "features": [
+    {
+      "h": "Three eras of old film",
+      "p": "The 1910s look is cold black and white with heavy grain, strong flicker and fast motion. The 1920s look is softer, with a sepia tone. The 1930–40s look is crisp newsreel black and white, steady and clean. Each one sets tone, grain, damage, flicker, weave and speed together."
+    },
+    {
+      "h": "A silent movie filter you can tune",
+      "p": "One Strength slider turns the wear up or down. Fine-Tune adjusts grain, damage, flicker, weave and speed one by one, and you can keep the original frame or crop to 4:3."
+    },
+    {
+      "h": "Title cards, the way silent films told the story",
+      "p": "Open with a title, cut in with a line in the middle and close with \"The End\". You type right on the card, so you see what your audience will see."
+    },
+    {
+      "h": "Ragtime piano and the whir of a projector",
+      "p": "A ragtime piano and an organ waltz were composed and synthesized for this app, with no licensed recordings and no samples. You can add the sound of a projector, or keep your original sound, aged to match the era."
+    },
+    {
+      "h": "Photos into a film",
+      "p": "Pick 1 to 20 photos, choose how long each one stays, and film1900 joins them into one old film. A single photo can also be saved as an old photograph."
+    },
+    {
+      "h": "Processed on your iPhone",
+      "p": "Photos and videos never leave the device. The app asks only for permission to add to your photo library, and you choose what to bring in with the system picker."
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/apps/film1900/en/01.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "film1900 editor showing a steam locomotive in grainy black and white with the 1910s look selected and Strength, Frame, Sound and Titles buttons below",
+      "caption": "Today's video in the 1910s look"
+    },
+    {
+      "src": "/images/apps/film1900/en/02.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "film1900 editor showing a dog running on a beach in a soft sepia tone with the 1920s look selected among 1910s, 1920s and 1930–40s",
+      "caption": "Three eras: 1910s, 1920s, 1930–40s"
+    },
+    {
+      "src": "/images/apps/film1900/en/03.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "film1900 Titles panel with a black title card reading An Afternoon in the Park and switches for the title card and the middle card",
+      "caption": "Title cards you type on directly"
+    },
+    {
+      "src": "/images/apps/film1900/en/04.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "film1900 Sound panel over a black-and-white shot of hands on a piano, with Ragtime Piano selected next to Organ Waltz and Projector Sound switched on",
+      "caption": "Ragtime piano and projector sound"
+    },
+    {
+      "src": "/images/apps/film1900/en/05.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "film1900 Photos panel with four numbered photo thumbnails and a per-photo length of 3 seconds chosen from 2, 3 and 5 seconds",
+      "caption": "1 to 20 photos into one film"
+    }
+  ],
+  "specs": [
+    {
+      "k": "Requirements",
+      "v": "iPhone, iOS 26 or later"
+    },
+    {
+      "k": "Ways to start",
+      "v": "Shoot, Make a photo, Make a video (1 to 20 photos, or one video)"
+    },
+    {
+      "k": "Looks",
+      "v": "1910s, 1920s and 1930–40s, with a Strength slider and Fine-Tune for grain, damage, flicker, weave and speed"
+    },
+    {
+      "k": "Frame",
+      "v": "Original frame or 4:3"
+    },
+    {
+      "k": "Title cards",
+      "v": "Opening title, a card in the middle and \"The End\""
+    },
+    {
+      "k": "Sound",
+      "v": "Ragtime Piano, Organ Waltz, projector sound, or your original sound aged to match"
+    },
+    {
+      "k": "Comfort",
+      "v": "Flicker is capped, with a Reduce Flicker setting; works with larger text and VoiceOver"
+    },
+    {
+      "k": "Privacy",
+      "v": "Processed on the device; no account, no server, no analytics; add-only access to the photo library"
+    },
+    {
+      "k": "Languages",
+      "v": "English, Korean, Japanese, Simplified and Traditional Chinese, Spanish, German, French, Portuguese (Brazil), Italian, Russian and Turkish"
+    }
+  ],
+  "limits": [
+    "film1900 runs on iPhone only. There is no iPad, Mac or Android version.",
+    "All three looks are black-and-white or sepia. There are no colour film looks.",
+    "A video is made either from photos (1 to 20) or from one video. Photos and video cannot be mixed in the same film.",
+    "The camera viewfinder shows tone, grain, damage and flicker while you shoot. The fast hand-cranked motion appears afterwards, in the editor and in the saved file.",
+    "Shooting, editing and previewing work as soon as you open the app. Saving or sharing a photo or video with the effect is unlocked inside the app. Originals shot with the in-app camera can always be saved without the effect.",
+    "Photos and videos you bring in are copied into the app so you can keep editing, and those copies are removed 30 days after you last opened them."
+  ],
+  "faq": [
+    {
+      "q": "How do I make a video look like an old silent film?",
+      "a": "Tap Make a video, pick a video from your library and choose an era. The 1910s look is applied as soon as the video opens, and you can switch to the 1920s or 1930–40s, adjust the strength and add title cards and music."
+    },
+    {
+      "q": "Can I shoot with the old film look instead of adding it later?",
+      "a": "Yes. Shoot opens a camera with a live old-film viewfinder for photos and videos. You see the tone, grain, damage and flicker while you frame, and the faster motion is added when you open the clip in the editor."
+    },
+    {
+      "q": "Can I turn photos into an old film?",
+      "a": "Yes. Pick 1 to 20 photos, set how long each one stays on screen, and they are joined into one film with the same looks, title cards and music. One photo can also be saved as an old photograph."
+    },
+    {
+      "q": "Where does the music come from?",
+      "a": "The ragtime piano and the organ waltz were newly composed and synthesized for film1900. No licensed recordings or samples are used."
+    },
+    {
+      "q": "Do my photos and videos get uploaded?",
+      "a": "No. Everything is processed on your iPhone, with no account, no server and no analytics. Something leaves the device only when you share it yourself."
+    },
+    {
+      "q": "Is the flicker safe to watch?",
+      "a": "Flicker is capped in every look, and the Reduce Flicker setting lowers it further in the viewfinder, the preview and the saved file."
+    }
+  ],
+  "card": {
+    "tagline": "An old film camera and silent movie filter for photos and videos",
+    "features": [
+      "Three eras: 1910s, 1920s, 1930–40s",
+      "Title cards and ragtime piano",
+      "Processed on your iPhone"
+    ]
+  },
+  "landing": {
+    "hero": {
+      "category": "old film camera",
+      "h1": "The best old film camera for iPhone.",
+      "sub": "Pick a video and it plays like a reel from a hundred years ago, with grain, flicker and the quick motion of a hand-cranked camera.",
+      "shots": [
+        "01",
+        "02"
+      ]
+    },
+    "pillars": [
+      {
+        "title": "More than a colour filter.",
+        "text": "Grain that moves, a lamp that flickers, a frame that weaves and motion that runs a little fast, all set together."
+      },
+      {
+        "title": "Told like a silent film.",
+        "text": "Open with a title card, add a line in the middle and close with \"The End\"."
+      },
+      {
+        "title": "It stays on your iPhone.",
+        "text": "No account, no server and no analytics. Photos and videos are processed on the device."
+      }
+    ],
+    "features": [
+      {
+        "h2": "Type the story on a title card.",
+        "p": "You write right on the card, so you see what your audience will see.",
+        "shot": "03"
+      },
+      {
+        "h2": "A ragtime piano for your film.",
+        "p": "Music composed and synthesized for this app, with the whir of a projector behind it.",
+        "shot": "04"
+      },
+      {
+        "h2": "A few photos become a film.",
+        "p": "Pick 1 to 20 photos and choose how long each one stays.",
+        "shot": "05"
+      }
+    ],
+    "midCta": {
+      "h2": "Got a video in your library?",
+      "p": "Pick one and watch it turn into an old film."
+    },
+    "closeH2": "Make today look a hundred years old.",
+    "trust": [
+      "No account",
+      "No analytics",
+      "Processed on your iPhone",
+      "Works with VoiceOver"
+    ]
+  }
+}

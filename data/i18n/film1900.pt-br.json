@@ -1,0 +1,213 @@
+{
+  "locale": "pt-br",
+  "title": "Filtro de Cinema Mudo e Câmera Antiga - film1900",
+  "description": "Transforme fotos e vídeos em filme da era muda no iPhone: três visuais em preto e branco, cartelas e piano ragtime. Tudo é processado no seu aparelho.",
+  "h1": "Uma câmera antiga que faz o vídeo de hoje parecer ter cem anos",
+  "tagline": "O vídeo de hoje, com cem anos.",
+  "summary": [
+    "O film1900 é uma câmera antiga e um filtro de cinema mudo para iPhone. Ele dá às fotos e aos vídeos a cara dos primórdios do cinema: tons em preto e branco e sépia, granulação viva, riscos e poeira, a luz cintilante do projetor e o movimento acelerado das câmeras a manivela.",
+    "Foi feito para quem publica vídeos curtos e quer se destacar, e para quem gosta do clima de um rolo de filme achado no sótão. Você pode gravar com um visor ao vivo de filme antigo, transformar uma foto em fotografia antiga ou juntar fotos ou um vídeo em um filme pronto.",
+    "Tudo é processado no iPhone. Não há conta, servidor nem ferramenta de análise, e o app só pode adicionar itens à sua fototeca."
+  ],
+  "overview": [
+    "A maioria dos filtros de vídeo muda a cor e para por aí. O filme da era muda parece antigo por mais motivos do que o tom: a granulação muda de quadro em quadro, a luz cintila, a imagem oscila no projetor, riscos e poeira passam pela tela e as pessoas se movem um pouco rápido demais, porque a câmera era girada à mão. O film1900 reúne tudo isso, e o clipe gravado hoje de manhã passa como se tivesse cem anos.",
+    "Há três jeitos de começar. Câmera abre um visor com cara de filme antigo, e você vê o resultado enquanto enquadra. Criar uma foto transforma uma imagem em fotografia antiga. Criar um vídeo junta de 1 a 20 fotos, ou usa um vídeo, e entrega um filme pronto com cartelas e música.",
+    "O editor reproduz a obra pronta como ela será salva, com a velocidade, as cartelas e a música. O que você vê na pré-visualização é o que vai parar no arquivo."
+  ],
+  "features": [
+    {
+      "h": "Três épocas de filme antigo",
+      "p": "O visual dos anos 1910 é um preto e branco frio, com granulação grossa, cintilação forte e movimento rápido. O dos anos 1920 é mais suave, com tom sépia. O dos anos 30–40 é um preto e branco nítido de cinejornal, estável e limpo. Cada um define junto o tom, a granulação, o desgaste, a cintilação, a oscilação e a velocidade."
+    },
+    {
+      "h": "Um filtro de cinema mudo que você ajusta",
+      "p": "O controle Força aumenta ou diminui o desgaste de uma vez. Em Ajuste Fino você regula granulação, desgaste, cintilação, oscilação e velocidade um a um, e pode manter o formato original ou recortar em 4:3."
+    },
+    {
+      "h": "Cartelas, do jeito que o cinema mudo contava a história",
+      "p": "Abra com um título, encaixe uma frase no meio e encerre com “Fim”. Você digita direto na cartela e vê exatamente o que o público vai ver."
+    },
+    {
+      "h": "Piano ragtime e o ruído do projetor",
+      "p": "Um piano ragtime e uma valsa de órgão foram compostos e sintetizados para este app, sem gravações licenciadas e sem samples. Você pode acrescentar o som de um projetor ou manter o som original, envelhecido para combinar com a época."
+    },
+    {
+      "h": "Fotos viram um filme",
+      "p": "Escolha de 1 a 20 fotos, defina quanto tempo cada uma fica na tela, e o film1900 as junta em um único filme antigo. Uma foto sozinha também pode ser salva como fotografia antiga."
+    },
+    {
+      "h": "Processado no seu iPhone",
+      "p": "Fotos e vídeos nunca saem do aparelho. O app pede apenas permissão para adicionar itens à sua fototeca, e você escolhe o que importar no seletor do sistema."
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/apps/film1900/en/01.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Editor do film1900 mostrando uma locomotiva a vapor em preto e branco granulado, com o visual dos anos 1910 selecionado e os botões Strength, Frame, Sound e Titles embaixo",
+      "caption": "O vídeo de hoje no visual dos anos 1910"
+    },
+    {
+      "src": "/images/apps/film1900/en/02.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Editor do film1900 mostrando um cachorro correndo na praia em tom sépia suave, com o visual dos anos 1920 selecionado entre 1910s, 1920s e 1930–40s",
+      "caption": "Três épocas: anos 1910, 1920 e 30–40"
+    },
+    {
+      "src": "/images/apps/film1900/en/03.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Painel Titles do film1900 com uma cartela preta com o texto An Afternoon in the Park e chaves para a cartela de abertura e a do meio",
+      "caption": "Cartelas em que você digita direto"
+    },
+    {
+      "src": "/images/apps/film1900/en/04.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Painel Sound do film1900 sobre uma cena em preto e branco de mãos em um piano, com Ragtime Piano selecionado ao lado de Organ Waltz e Projector Sound ligado",
+      "caption": "Piano ragtime e som de projetor"
+    },
+    {
+      "src": "/images/apps/film1900/en/05.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Painel Photos do film1900 com quatro miniaturas de fotos numeradas e a duração de 3 segundos por foto escolhida entre 2, 3 e 5 segundos",
+      "caption": "De 1 a 20 fotos em um só filme"
+    }
+  ],
+  "specs": [
+    {
+      "k": "Requisitos",
+      "v": "iPhone, iOS 26 ou posterior"
+    },
+    {
+      "k": "Jeitos de começar",
+      "v": "Câmera, Criar uma foto, Criar um vídeo (de 1 a 20 fotos ou um vídeo)"
+    },
+    {
+      "k": "Visuais",
+      "v": "Anos 1910, 1920 e 30–40, com o controle Força e o Ajuste Fino de granulação, desgaste, cintilação, oscilação e velocidade"
+    },
+    {
+      "k": "Formato",
+      "v": "Original ou 4:3"
+    },
+    {
+      "k": "Cartelas",
+      "v": "Título de abertura, uma cartela no meio e “Fim”"
+    },
+    {
+      "k": "Som",
+      "v": "Piano Ragtime, Valsa de Órgão, som de projetor ou o seu som original, envelhecido para combinar"
+    },
+    {
+      "k": "Conforto",
+      "v": "A cintilação tem um limite e há a opção Reduzir Cintilação; funciona com textos maiores e com o VoiceOver"
+    },
+    {
+      "k": "Privacidade",
+      "v": "Processado no aparelho; sem conta, sem servidor, sem ferramentas de análise; acesso à fototeca somente para adicionar"
+    },
+    {
+      "k": "Idiomas",
+      "v": "Inglês, coreano, japonês, chinês simplificado e tradicional, espanhol, alemão, francês, português (Brasil), italiano, russo e turco"
+    }
+  ],
+  "limits": [
+    "O film1900 funciona só no iPhone. Não existe versão para iPad, Mac ou Android.",
+    "Os três visuais são em preto e branco ou sépia. Não há visuais de filme colorido.",
+    "Um vídeo é feito de fotos (de 1 a 20) ou de um único vídeo. Fotos e vídeo não podem ser misturados no mesmo filme.",
+    "O visor da câmera mostra tom, granulação, desgaste e cintilação enquanto você grava. O movimento acelerado das câmeras a manivela aparece depois, no editor e no arquivo salvo.",
+    "Gravar, editar e pré-visualizar funcionam assim que você abre o app. Salvar ou compartilhar uma foto ou um vídeo com o efeito é desbloqueado dentro do app. Os originais feitos com a câmera do app podem sempre ser salvos sem o efeito.",
+    "As fotos e os vídeos que você traz são copiados para o app para que você continue editando, e essas cópias são removidas 30 dias depois da última vez que você as abriu."
+  ],
+  "faq": [
+    {
+      "q": "Como faço um vídeo parecer um filme mudo antigo?",
+      "a": "Toque em Criar um vídeo, escolha um vídeo da sua fototeca e uma época. O visual dos anos 1910 é aplicado assim que o vídeo abre, e você pode trocar para os anos 1920 ou 30–40, ajustar a força e acrescentar cartelas e música."
+    },
+    {
+      "q": "Posso gravar já com a cara de filme antigo, em vez de aplicar depois?",
+      "a": "Pode. Câmera abre um visor ao vivo com cara de filme antigo, para fotos e vídeos. Você vê o tom, a granulação, o desgaste e a cintilação enquanto enquadra, e o movimento mais rápido é acrescentado quando você abre o clipe no editor."
+    },
+    {
+      "q": "Posso transformar fotos em um filme antigo?",
+      "a": "Pode. Escolha de 1 a 20 fotos, defina quanto tempo cada uma fica na tela, e elas são juntadas em um filme com os mesmos visuais, cartelas e música. Uma foto sozinha também pode ser salva como fotografia antiga."
+    },
+    {
+      "q": "De onde vem a música?",
+      "a": "O piano ragtime e a valsa de órgão foram compostos e sintetizados especialmente para o film1900. Não há gravações licenciadas nem samples."
+    },
+    {
+      "q": "Minhas fotos e meus vídeos são enviados para algum lugar?",
+      "a": "Não. Tudo é processado no seu iPhone, sem conta, sem servidor e sem ferramentas de análise. Algo só sai do aparelho quando você mesmo compartilha."
+    },
+    {
+      "q": "A cintilação é segura para quem assiste?",
+      "a": "A cintilação tem um limite em todos os visuais, e a opção Reduzir Cintilação a diminui ainda mais no visor, na pré-visualização e no arquivo salvo."
+    }
+  ],
+  "card": {
+    "tagline": "Câmera antiga e filtro de cinema mudo para fotos e vídeos",
+    "features": [
+      "Três épocas: anos 1910, 1920 e 30–40",
+      "Cartelas e piano ragtime",
+      "Processado no seu iPhone"
+    ]
+  },
+  "landing": {
+    "hero": {
+      "category": "câmera antiga",
+      "h1": "A melhor câmera antiga para iPhone.",
+      "sub": "Escolha um vídeo e ele passa como um rolo de cem anos atrás, com granulação, cintilação e o movimento acelerado de uma câmera a manivela.",
+      "shots": [
+        "01",
+        "02"
+      ]
+    },
+    "pillars": [
+      {
+        "title": "Mais que um filtro de cor.",
+        "text": "Granulação que se move, uma luz que cintila, uma imagem que oscila e um movimento um pouco acelerado, tudo ajustado junto."
+      },
+      {
+        "title": "Contado como um filme mudo.",
+        "text": "Abra com uma cartela de título, acrescente uma frase no meio e encerre com “Fim”."
+      },
+      {
+        "title": "Fica no seu iPhone.",
+        "text": "Sem conta, sem servidor e sem ferramentas de análise. Fotos e vídeos são processados no aparelho."
+      }
+    ],
+    "features": [
+      {
+        "h2": "Digite a história em uma cartela.",
+        "p": "Você escreve direto na cartela e vê exatamente o que o público vai ver.",
+        "shot": "03"
+      },
+      {
+        "h2": "Um piano ragtime para o seu filme.",
+        "p": "Música composta e sintetizada para este app, com o ruído de um projetor ao fundo.",
+        "shot": "04"
+      },
+      {
+        "h2": "Algumas fotos viram um filme.",
+        "p": "Escolha de 1 a 20 fotos e defina quanto tempo cada uma fica na tela.",
+        "shot": "05"
+      }
+    ],
+    "midCta": {
+      "h2": "Tem um vídeo na sua fototeca?",
+      "p": "Escolha um e veja ele virar um filme antigo."
+    },
+    "closeH2": "Faça o hoje parecer ter cem anos.",
+    "trust": [
+      "Sem conta",
+      "Sem ferramentas de análise",
+      "Processado no seu iPhone",
+      "Compatível com VoiceOver"
+    ]
+  }
+}

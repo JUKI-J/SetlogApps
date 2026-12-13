@@ -1149,6 +1149,103 @@
           }
         }
       }
+    },
+    {
+      "slug": "film1900",
+      "status": "live",
+      "name": "film1900",
+      "storeNames": {
+        "en": "film1900: Old Film Camera",
+        "ko": "film1900: 옛날 영화 카메라"
+      },
+      "appStoreId": "6846057653",
+      "storeKind": "ios",
+      "platforms": [
+        "iPhone"
+      ],
+      "heroOrientation": "portrait",
+      "minOS": "iOS 26",
+      "category": "Photo & Video",
+      "campaignLink": {
+        "en": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-en&mt=8",
+        "ko": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-ko&mt=8",
+        "ja": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-ja&mt=8",
+        "zh-hans": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-zh-hans&mt=8",
+        "zh-hant": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-zh-hant&mt=8",
+        "de": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-de&mt=8",
+        "fr": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-fr&mt=8",
+        "es": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-es&mt=8",
+        "it": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-it&mt=8",
+        "pt-br": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-pt-br&mt=8",
+        "ru": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-ru&mt=8",
+        "tr": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-tr&mt=8"
+      },
+      "playUrl": null,
+      "locales": [
+        "en",
+        "ko",
+        "ja",
+        "zh-hans",
+        "zh-hant",
+        "de",
+        "fr",
+        "es",
+        "it",
+        "pt-br",
+        "ru",
+        "tr"
+      ],
+      "primaryLocale": "en",
+      "icon": "/images/film1900-icon.png",
+      "guides": [],
+      "keywords": {
+        "en": [
+          "old film camera app",
+          "silent movie filter",
+          "vintage film filter for video",
+          "1920s video effect"
+        ],
+        "ko": [
+          "옛날 영화 필터",
+          "흑백 무성영화 필터",
+          "옛날 영상 효과",
+          "빈티지 필름 카메라 앱"
+        ]
+      },
+      "forbiddenClaims": [
+        "Chaplin",
+        "채플린",
+        "Charlie",
+        "The Tramp",
+        "チャップリン",
+        "卓别林",
+        "卓別林",
+        "Чаплин",
+        "iPad app",
+        "Android app",
+        "watermark",
+        "워터마크"
+      ],
+      "updated": "2026-12-13",
+      "site": {
+        "supportLabel": "film1900 · iPhone",
+        "supportHref": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-support&mt=8",
+        "privacyName": "film1900",
+        "privacyLangs": [
+          "en",
+          "kr"
+        ],
+        "about": {
+          "en": {
+            "name": "film1900",
+            "text": "An iPhone camera and filter app that turns photos and videos into silent-era film, with title cards and ragtime piano"
+          },
+          "ko": {
+            "name": "film1900",
+            "text": "사진과 동영상을 흑백 무성영화풍으로 바꾸고 자막 카드와 래그타임 피아노를 붙여 주는 iPhone 카메라·필터 앱"
+          }
+        }
+      }
     }
   ]
 }

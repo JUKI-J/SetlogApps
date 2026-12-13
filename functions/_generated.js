@@ -128,6 +128,20 @@ export const locales = {
   "pt-br",
   "ru",
   "tr"
+ ],
+ "film1900": [
+  "en",
+  "ko",
+  "ja",
+  "zh-hans",
+  "zh-hant",
+  "de",
+  "fr",
+  "es",
+  "it",
+  "pt-br",
+  "ru",
+  "tr"
  ]
 };
 export const primaryLocale = {
@@ -140,7 +154,8 @@ export const primaryLocale = {
  "zipda": "en",
  "onesync": "en",
  "timerlync": "en",
- "laplync": "en"
+ "laplync": "en",
+ "film1900": "en"
 };
 export const storeLinks = {
  "charcoalplayer": {
@@ -596,6 +611,56 @@ export const storeLinks = {
   },
   "tr": {
    "apple": "https://apps.apple.com/app/apple-store/id6793554365?pt=118586419&ct=web-laplync-tr&mt=8",
+   "play": null
+  }
+ },
+ "film1900": {
+  "en": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-en&mt=8",
+   "play": null
+  },
+  "ko": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-ko&mt=8",
+   "play": null
+  },
+  "ja": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-ja&mt=8",
+   "play": null
+  },
+  "zh-hans": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-zh-hans&mt=8",
+   "play": null
+  },
+  "zh-hant": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-zh-hant&mt=8",
+   "play": null
+  },
+  "de": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-de&mt=8",
+   "play": null
+  },
+  "fr": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-fr&mt=8",
+   "play": null
+  },
+  "es": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-es&mt=8",
+   "play": null
+  },
+  "it": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-it&mt=8",
+   "play": null
+  },
+  "pt-br": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-pt-br&mt=8",
+   "play": null
+  },
+  "ru": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-ru&mt=8",
+   "play": null
+  },
+  "tr": {
+   "apple": "https://apps.apple.com/app/apple-store/id6846057653?pt=118586419&ct=web-film1900-tr&mt=8",
    "play": null
   }
  }

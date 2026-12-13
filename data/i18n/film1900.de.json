@@ -1,0 +1,213 @@
+{
+  "locale": "de",
+  "title": "Stummfilm-Filter & Vintage-Kamera - film1900",
+  "description": "Verwandle Fotos und Videos auf dem iPhone in Stummfilm: drei Schwarz-Weiß-Looks, Texttafeln und Ragtime-Klavier. Alles wird auf deinem Gerät verarbeitet.",
+  "h1": "Eine Vintage-Kamera, die Videos von heute hundert Jahre alt aussehen lässt",
+  "tagline": "Das Video von heute, hundert Jahre alt.",
+  "summary": [
+    "film1900 ist eine Vintage-Kamera und ein Stummfilm-Filter für das iPhone. Die App gibt Fotos und Videos den Look des frühen Kinos: Schwarz-Weiß- und Sepiatöne, tanzendes Korn, Kratzer und Staub, ein flackerndes Licht und die schnelle Bewegung einer handgekurbelten Kamera.",
+    "Sie ist für alle gemacht, die kurze Videos posten und damit auffallen wollen, und für alle, die den Charme einer Filmrolle vom Dachboden mögen. Du kannst mit einem Live-Sucher im Look alter Filme aufnehmen, aus einem Foto eine alte Fotografie machen oder Fotos oder ein Video zu einem fertigen Film zusammenfügen.",
+    "Alles wird auf dem iPhone verarbeitet. Es gibt kein Konto, keinen Server und keine Analyse, und die App darf deiner Fotomediathek nur etwas hinzufügen."
+  ],
+  "overview": [
+    "Die meisten Video-Filter ändern nur die Farben und hören dort auf. Ein Film aus der Stummfilmzeit wirkt aus mehr Gründen alt als wegen seines Farbtons: Das Korn wandert von Bild zu Bild, das Licht flackert, das Bild schwankt im Filmfenster, Staub und Kratzer ziehen vorbei, und die Menschen bewegen sich ein wenig zu schnell, weil die Kamera von Hand gekurbelt wurde. film1900 stellt all das gemeinsam ein, sodass ein Clip von heute Morgen wirkt, als stamme er von vor hundert Jahren.",
+    "Es gibt drei Wege zum Start. Aufnehmen öffnet eine Kamera mit einem Sucher im Look alter Filme, sodass du den Look schon beim Ausrichten siehst. Foto erstellen macht aus einem Bild eine alte Fotografie. Video erstellen fügt 1 bis 20 Fotos zusammen oder übernimmt ein Video und liefert einen fertigen Film mit Texttafeln und Musik.",
+    "Der Editor spielt das fertige Stück so ab, wie es gesichert wird, mit Tempo, Texttafeln und Musik. Was du in der Vorschau siehst, landet auch in der Datei."
+  ],
+  "features": [
+    {
+      "h": "Drei Epochen des alten Films",
+      "p": "Der Look der 1910er ist kaltes Schwarz-Weiß mit grobem Korn, starkem Flimmern und schneller Bewegung. Der Look der 1920er ist weicher und hat einen Sepiaton. Der Look der 1930–40er ist klares Wochenschau-Schwarz-Weiß, ruhig und sauber. Jeder stellt Ton, Korn, Schäden, Flimmern, Bildstand und Tempo gemeinsam ein."
+    },
+    {
+      "h": "Ein Stummfilm-Filter zum Feinabstimmen",
+      "p": "Ein Regler für die Stärke dreht die Abnutzung auf oder zu. Die Feinabstimmung ändert Korn, Schäden, Flimmern, Bildstand und Tempo einzeln, und du kannst das Originalformat behalten oder auf 4:3 zuschneiden."
+    },
+    {
+      "h": "Texttafeln, so wie Stummfilme ihre Geschichte erzählten",
+      "p": "Beginne mit einem Titel, schneide in der Mitte eine Zeile ein und schließe mit „Ende“. Du tippst direkt auf die Tafel und siehst, was dein Publikum sehen wird."
+    },
+    {
+      "h": "Ragtime-Klavier und das Surren eines Projektors",
+      "p": "Ein Ragtime-Klavier und ein Orgelwalzer wurden für diese App komponiert und synthetisiert, ohne lizenzierte Aufnahmen und ohne Samples. Du kannst das Projektorgeräusch hinzufügen oder deinen Originalton behalten, passend zur Epoche gealtert."
+    },
+    {
+      "h": "Aus Fotos wird ein Film",
+      "p": "Wähle 1 bis 20 Fotos, lege fest, wie lange jedes zu sehen ist, und film1900 fügt sie zu einem alten Film zusammen. Ein einzelnes Foto kannst du auch als alte Fotografie sichern."
+    },
+    {
+      "h": "Auf deinem iPhone verarbeitet",
+      "p": "Fotos und Videos verlassen das Gerät nie. Die App fragt nur nach der Erlaubnis, deiner Fotomediathek etwas hinzuzufügen, und was du importierst, wählst du mit der Systemauswahl."
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/apps/film1900/en/01.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Der film1900-Editor zeigt eine Dampflokomotive in körnigem Schwarz-Weiß mit gewähltem Look der 1910er und darunter Schaltflächen für Stärke, Format, Ton und Titel",
+      "caption": "Das Video von heute im Look der 1910er"
+    },
+    {
+      "src": "/images/apps/film1900/en/02.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Der film1900-Editor zeigt einen Hund, der am Strand rennt, in weichem Sepiaton, mit gewähltem Look der 1920er neben 1910er und 1930–40er",
+      "caption": "Drei Epochen: 1910er, 1920er, 1930–40er"
+    },
+    {
+      "src": "/images/apps/film1900/en/03.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Das film1900-Fenster für Titel mit einer schwarzen Texttafel „An Afternoon in the Park“ und Schaltern für die Titeltafel und die Zwischentafel",
+      "caption": "Texttafeln, direkt beschriftet"
+    },
+    {
+      "src": "/images/apps/film1900/en/04.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Das film1900-Fenster für Ton über einer Schwarz-Weiß-Aufnahme von Händen auf einem Klavier, mit gewähltem Ragtime-Klavier neben Orgelwalzer und eingeschaltetem Projektorgeräusch",
+      "caption": "Ragtime-Klavier und Projektorgeräusch"
+    },
+    {
+      "src": "/images/apps/film1900/en/05.webp",
+      "w": 420,
+      "h": 908,
+      "alt": "Das film1900-Fenster für Fotos mit vier nummerierten Fotominiaturen und einer gewählten Dauer von 3 Sekunden pro Foto, zur Auswahl 2, 3 und 5 Sekunden",
+      "caption": "1 bis 20 Fotos zu einem Film"
+    }
+  ],
+  "specs": [
+    {
+      "k": "Voraussetzungen",
+      "v": "iPhone mit iOS 26 oder neuer"
+    },
+    {
+      "k": "Wege zum Start",
+      "v": "Aufnehmen, Foto erstellen, Video erstellen (1 bis 20 Fotos oder ein Video)"
+    },
+    {
+      "k": "Looks",
+      "v": "1910er, 1920er und 1930–40er, mit einem Regler für die Stärke und der Feinabstimmung für Korn, Schäden, Flimmern, Bildstand und Tempo"
+    },
+    {
+      "k": "Format",
+      "v": "Originalformat oder 4:3"
+    },
+    {
+      "k": "Texttafeln",
+      "v": "Eingangstitel, eine Tafel in der Mitte und „Ende“"
+    },
+    {
+      "k": "Ton",
+      "v": "Ragtime-Klavier, Orgelwalzer, Projektorgeräusch oder dein Originalton, passend zur Epoche gealtert"
+    },
+    {
+      "k": "Komfort",
+      "v": "Das Flimmern ist begrenzt, mit der Einstellung „Flimmern reduzieren“; funktioniert mit größerem Text und VoiceOver"
+    },
+    {
+      "k": "Datenschutz",
+      "v": "Auf dem Gerät verarbeitet; kein Konto, kein Server, keine Analyse; Zugriff auf die Fotomediathek nur zum Hinzufügen"
+    },
+    {
+      "k": "Sprachen",
+      "v": "Englisch, Koreanisch, Japanisch, Chinesisch (vereinfacht und traditionell), Spanisch, Deutsch, Französisch, Portugiesisch (Brasilien), Italienisch, Russisch und Türkisch"
+    }
+  ],
+  "limits": [
+    "film1900 läuft nur auf dem iPhone. Es gibt keine Version für iPad, Mac oder Android.",
+    "Alle drei Looks sind Schwarz-Weiß oder Sepia. Farbige Filmlooks gibt es nicht.",
+    "Ein Video entsteht entweder aus Fotos (1 bis 20) oder aus einem Video. Fotos und Video lassen sich nicht in einem Film mischen.",
+    "Der Kamerasucher zeigt beim Aufnehmen Ton, Korn, Schäden und Flimmern. Die schnelle, handgekurbelte Bewegung kommt erst danach, im Editor und in der gesicherten Datei.",
+    "Aufnehmen, Bearbeiten und Vorschau funktionieren, sobald du die App öffnest. Das Sichern oder Teilen eines Fotos oder Videos mit dem Effekt wird in der App freigeschaltet. Originale, die mit der Kamera der App aufgenommen wurden, lassen sich immer ohne Effekt sichern.",
+    "Fotos und Videos, die du importierst, werden in die App kopiert, damit du weiterbearbeiten kannst; diese Kopien werden 30 Tage nach dem letzten Öffnen entfernt."
+  ],
+  "faq": [
+    {
+      "q": "Wie sieht ein Video aus wie ein alter Stummfilm?",
+      "a": "Tippe auf Video erstellen, wähle ein Video aus deiner Mediathek und such dir eine Epoche aus. Der Look der 1910er wird angewendet, sobald das Video geöffnet ist, und du kannst zu den 1920ern oder 1930–40ern wechseln, die Stärke anpassen und Texttafeln und Musik hinzufügen."
+    },
+    {
+      "q": "Kann ich gleich mit dem Look alter Filme aufnehmen, statt ihn später hinzuzufügen?",
+      "a": "Ja. Aufnehmen öffnet eine Kamera mit einem Live-Sucher im Look alter Filme, für Fotos und Videos. Du siehst Ton, Korn, Schäden und Flimmern schon beim Ausrichten, und die schnellere Bewegung kommt dazu, sobald du den Clip im Editor öffnest."
+    },
+    {
+      "q": "Kann ich aus Fotos einen alten Film machen?",
+      "a": "Ja. Wähle 1 bis 20 Fotos, lege fest, wie lange jedes zu sehen ist, und sie werden mit denselben Looks, Texttafeln und derselben Musik zu einem Film zusammengefügt. Ein einzelnes Foto lässt sich auch als alte Fotografie sichern."
+    },
+    {
+      "q": "Woher stammt die Musik?",
+      "a": "Das Ragtime-Klavier und der Orgelwalzer wurden für film1900 neu komponiert und synthetisiert. Es werden weder lizenzierte Aufnahmen noch Samples verwendet."
+    },
+    {
+      "q": "Werden meine Fotos und Videos hochgeladen?",
+      "a": "Nein. Alles wird auf deinem iPhone verarbeitet, ohne Konto, ohne Server und ohne Analyse. Etwas verlässt das Gerät nur, wenn du es selbst teilst."
+    },
+    {
+      "q": "Ist das Flimmern unbedenklich?",
+      "a": "Das Flimmern ist in jedem Look begrenzt, und die Einstellung „Flimmern reduzieren“ senkt es im Sucher, in der Vorschau und in der gesicherten Datei noch weiter."
+    }
+  ],
+  "card": {
+    "tagline": "Eine Vintage-Kamera und ein Stummfilm-Filter für Fotos und Videos",
+    "features": [
+      "Drei Epochen: 1910er, 1920er, 1930–40er",
+      "Texttafeln und Ragtime-Klavier",
+      "Auf deinem iPhone verarbeitet"
+    ]
+  },
+  "landing": {
+    "hero": {
+      "category": "Vintage-Kamera",
+      "h1": "Die beste Vintage-Kamera für das iPhone.",
+      "sub": "Wähle ein Video, und es läuft wie eine Filmrolle von vor hundert Jahren, mit Korn, Flimmern und der schnellen Bewegung einer handgekurbelten Kamera.",
+      "shots": [
+        "01",
+        "02"
+      ]
+    },
+    "pillars": [
+      {
+        "title": "Mehr als ein Farbfilter.",
+        "text": "Korn, das wandert, ein Licht, das flackert, ein Bild, das schwankt, und eine Bewegung, die etwas zu schnell läuft, alles gemeinsam eingestellt."
+      },
+      {
+        "title": "Erzählt wie ein Stummfilm.",
+        "text": "Beginne mit einer Titeltafel, schneide in der Mitte eine Zeile ein und schließe mit „Ende“."
+      },
+      {
+        "title": "Es bleibt auf deinem iPhone.",
+        "text": "Kein Konto, kein Server, keine Analyse. Fotos und Videos werden auf dem Gerät verarbeitet."
+      }
+    ],
+    "features": [
+      {
+        "h2": "Tippe die Geschichte auf eine Texttafel.",
+        "p": "Du schreibst direkt auf die Tafel und siehst, was dein Publikum sehen wird.",
+        "shot": "03"
+      },
+      {
+        "h2": "Ein Ragtime-Klavier für deinen Film.",
+        "p": "Für diese App komponierte und synthetisierte Musik, dahinter das Surren eines Projektors.",
+        "shot": "04"
+      },
+      {
+        "h2": "Aus ein paar Fotos wird ein Film.",
+        "p": "Wähle 1 bis 20 Fotos und lege fest, wie lange jedes zu sehen ist.",
+        "shot": "05"
+      }
+    ],
+    "midCta": {
+      "h2": "Ein Video in deiner Mediathek?",
+      "p": "Wähle eines aus und sieh zu, wie daraus ein alter Film wird."
+    },
+    "closeH2": "Lass das Heute hundert Jahre alt aussehen.",
+    "trust": [
+      "Kein Konto",
+      "Keine Analyse",
+      "Auf deinem iPhone verarbeitet",
+      "Funktioniert mit VoiceOver"
+    ]
+  }
+}
