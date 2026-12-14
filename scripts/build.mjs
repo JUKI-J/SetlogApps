@@ -16,6 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { claimRe, claimLabel } from './claims.mjs';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -329,11 +330,7 @@ const scan = (re, text, max = 5) => { const g = new RegExp(re.source, re.flags.i
 const osLabel = (a) => a.minOS.split(',').map((s) => s.trim()).filter(Boolean).map((s) => s + '+').join(', ');
 const localized = (obj, loc, fb) => (obj && (obj[loc] || obj.en || obj[fb] || Object.values(obj)[0])) || '';
 
-// forbiddenClaims: ALL-CAPS acronyms (2+ letters, e.g. NAS) match case-sensitively; every claim needs word boundaries (so pt "nas" / tr "nasıl" pass)
-function claimRe(f) {
-  const body = f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return new RegExp('(?<![\\p{L}\\p{N}])' + body + '(?![\\p{L}\\p{N}])', /^\p{Lu}{2,}$/u.test(f) ? 'u' : 'iu');
-}
+// forbiddenClaims matching lives in scripts/claims.mjs (shared with check-copy.mjs; cp:-encoded entries are decoded there)
 function validateCopy(a, loc, c) {
   const w = `${a.slug}/${loc}`;
   if (c.locale !== loc) err(`${w}: locale field is "${c.locale}"`);
@@ -357,7 +354,7 @@ function validateCopy(a, loc, c) {
   if (FREE_RE.test(text)) err(`${w}: forbidden "free" wording: ${text.match(FREE_RE)[0]}`);
   if (!ALLOW_PRICE && PRICE_RE.test(text)) err(`${w}: price/currency wording in copy: ${text.match(PRICE_RE)[0]}`);
   if (!ALLOW_PRICE && PRICING_MODEL_RE.test(text)) { const mm = text.match(PRICING_MODEL_RE); err(`${w}: pricing-model wording in copy: "${mm[0]}" ...${text.slice(Math.max(0, mm.index - 30), mm.index + 40).replace(/\s+/g, ' ')}...`); }
-  for (const f of a.forbiddenClaims) if (f && claimRe(f).test(text)) err(`${w}: forbiddenClaim "${f}" present`);
+  for (const f of a.forbiddenClaims) if (f && claimRe(f).test(text)) err(`${w}: forbiddenClaim "${claimLabel(f)}" present`);
   if (/<[a-z][^>]*>/i.test(text.replace(/\\"/g, ''))) warns.push(`${w}: copy contains HTML-like tags (will be escaped)`);
   return words;
 }

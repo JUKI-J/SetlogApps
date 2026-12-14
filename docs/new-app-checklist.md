@@ -2,6 +2,7 @@
 
 레지스트리 1건 + 로케일 카피 + 이미지를 넣고 `node scripts/build.mjs`를 돌리면 앱 페이지·카탈로그 카드·ItemList/SoftwareApplication/FAQ/Breadcrumb 스키마·`sitemap`이 생성된다.
    - 빌드는 **Node 23 이상**(현재 24)에서 실행한다 — 금지어 정규식이 `(?-i:…)` 문법을 쓴다. PATH를 시스템 기본으로 바꾸면 Node 19가 잡혀 wrangler·빌드 모두 실패한다.
+**공개 범위 규칙:** Pages 출력 폴더가 저장소 루트라 파일은 기본 공개다 — 내부 폴더·파일 종류(`scripts/ data/ templates/ docs/ functions/` · `*.md` · dot 파일 등)는 `functions/_middleware.js`의 `isPrivatePath`(거부 목록)가 404로 막는다. **새 내부 폴더/파일 종류를 만들면 거기에 추가한다.** 금지 이름(인물·상표)은 `forbiddenClaims`에 글자가 아니라 `cp:<코드포인트,…>` 꼴로 쓴다(`node scripts/claims.mjs --encode "<이름>"`; 판정은 `scripts/claims.mjs` 하나, 시험 `node scripts/claims.test.mjs`).
 **전제: 출시(ASC 승인·판매 개시) 후에만 진행한다. 미출시 앱 페이지는 만들지 않는다.**
 정본 계획: `.claude/plans/drafts/20261025-app-pages-seo.md` (출시 앱은 예외 없이 전부 적용).
 

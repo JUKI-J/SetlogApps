@@ -1,6 +1,7 @@
 // Check one i18n copy file against the same wording and length rules build.mjs applies, without generating anything.
 // usage: node scripts/check-copy.mjs <slug> <locale> [<locale> ...]
 import fs from 'node:fs';
+import { claimRe, claimLabel } from './claims.mjs';
 
 const src = fs.readFileSync(new URL('./build.mjs', import.meta.url), 'utf8');
 const from = src.indexOf('const FREE_SRC');
@@ -14,7 +15,6 @@ const [slug, ...locs] = process.argv.slice(2);
 const app = JSON.parse(fs.readFileSync('data/apps.json', 'utf8')).apps.find((a) => a.slug === slug);
 const UI = JSON.parse(fs.readFileSync('data/i18n/_ui.json', 'utf8'));
 const en = JSON.parse(fs.readFileSync(`data/i18n/${slug}.en.json`, 'utf8'));
-const claimRe = (f) => new RegExp('(?<![\\p{L}\\p{N}])' + f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{N}])', /^\p{Lu}{2,}$/u.test(f) ? 'u' : 'iu');
 const shape = (v) => (Array.isArray(v) ? v.map(shape) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).map((k) => [k, shape(v[k])])) : typeof v);
 
 let bad = 0;
@@ -46,7 +46,7 @@ for (const loc of locs) {
     const m = all.match(re);
     if (m) errs.push(`${name} wording "${m[0]}" in ...${all.slice(Math.max(0, m.index - 30), m.index + 40).replace(/\s+/g, ' ')}...`);
   }
-  for (const f of app.forbiddenClaims) if (claimRe(f).test(all)) errs.push(`forbiddenClaim "${f}"`);
+  for (const f of app.forbiddenClaims) if (claimRe(f).test(all)) errs.push(`forbiddenClaim "${claimLabel(f)}"`);
   console.log(`${loc}: ${errs.length ? 'FAIL' : 'ok'} (${words} words, title ${c.title.length}, description ${d})`);
   for (const e of errs) console.log('  - ' + e);
   if (errs.length) bad++;

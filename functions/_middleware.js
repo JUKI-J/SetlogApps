@@ -20,6 +20,48 @@ const APP_PATH = /^\/([a-z0-9]+(?:-[a-z0-9]+)*)(\/[a-z]{2}(?:-[a-z]{2,4})?)?\/?(
 
 // language detection (plan 20261108 §3): only /<slug>/ without locale segment, GET/HEAD
 
+// ---- non-public paths (the Pages output directory is the repo root, so internal files would otherwise be served) ----
+// Deny-list, applied first for EVERY host. Anything not listed stays public. When you add a new internal top-level
+// folder or file type to the repo, add it here (see docs/new-app-checklist.md "공개 범위").
+const PRIVATE_TOP = new Set(['scripts', 'data', 'templates', 'docs', 'functions', 'node_modules', 'checkpoint', 'planning']);
+const PRIVATE_FILE = /\.(md|mjs|cjs|sh|toml|lock|log|env)$|^(package(-lock)?\.json|_redirects|_headers|wrangler\.(toml|json))$/;
+// Returns true when the request path points at a non-public file/dir. Normalises first: percent-decoding (repeated, so
+// %252e does not slip through), backslashes, "." / ".." / empty segments, case, trailing dots/spaces per segment.
+function isPrivatePath(rawPath) {
+  let p = rawPath;
+  try {
+    for (let i = 0; i < 4 && p.includes('%'); i++) p = decodeURIComponent(p);
+    if (p.includes('%')) return true; // still encoded after 4 passes -> hostile
+  } catch { return true; } // malformed escape
+  if (p.includes('\0')) return true;
+  const segs = [];
+  for (const raw of p.replace(/\\/g, '/').split('/')) {
+    let seg = raw.toLowerCase();
+    if (seg !== '.' && seg !== '..') seg = seg.replace(/[.\s]+$/, ''); // "readme.md." / "readme.md " -> "readme.md"
+    if (seg === '' || seg === '.') continue;
+    if (seg === '..') { segs.pop(); continue; }
+    segs.push(seg);
+  }
+  if (segs.length === 0) return false;
+  if (PRIVATE_TOP.has(segs[0])) return true;
+  // dot-files / dot-dirs anywhere (.git, .wrangler, .env, .claude, .idea, .gitignore) except /.well-known/
+  if (segs.some((s, i) => s.startsWith('.') && !(i === 0 && s === '.well-known'))) return true;
+  return PRIVATE_FILE.test(segs[segs.length - 1]);
+}
+async function notFound(env, url) {
+  for (const p of ['/404.html', '/404']) {
+    try {
+      const r = await env.ASSETS.fetch(new URL(p, url));
+      if (r.status === 200) {
+        const h = new Headers(r.headers);
+        h.delete('etag'); h.delete('content-length'); h.set('cache-control', 'public, max-age=0, must-revalidate');
+        return new Response(r.body, { status: 404, headers: h });
+      }
+    } catch { /* fall through */ }
+  }
+  return new Response('Not Found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+}
+
 function readCookie(header, name) {
   for (const part of (header || '').split(';')) {
     const i = part.indexOf('=');
@@ -39,6 +81,8 @@ export async function onRequest(context) {
   const url = new URL(request.url);
   const host = url.hostname.toLowerCase();
   const path = url.pathname;
+
+  if (isPrivatePath(path)) return notFound(env, url);
 
   if (host === 'www.setlog.net') {
     return Response.redirect(MAIN + path + url.search, 301);
