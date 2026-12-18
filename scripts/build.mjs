@@ -17,6 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { claimRe, claimLabel } from './claims.mjs';
+import { canonFromArgs, canonErrors, CanonError } from './film1900-canon.mjs';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -69,6 +70,9 @@ const ADS_RE = /adsbygoogle|googlesyndication|doubleclick|googletagservices/i;
 const errors = [];
 const warns = [];
 const err = (m) => errors.push(m);
+// optional film1900 canon (--forbidden <forbidden-names.json> --claims <false-claims.json>); applies to the film1900 copy only. A bad path fails the build.
+let CANON = { forbidden: null, claims: null };
+try { CANON = canonFromArgs(ARGS); } catch (e) { if (!(e instanceof CanonError)) throw e; err(`canon: ${e.message}`); }
 const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const exists = (p) => fs.existsSync(path.join(ROOT, p));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -355,6 +359,10 @@ function validateCopy(a, loc, c) {
   if (!ALLOW_PRICE && PRICE_RE.test(text)) err(`${w}: price/currency wording in copy: ${text.match(PRICE_RE)[0]}`);
   if (!ALLOW_PRICE && PRICING_MODEL_RE.test(text)) { const mm = text.match(PRICING_MODEL_RE); err(`${w}: pricing-model wording in copy: "${mm[0]}" ...${text.slice(Math.max(0, mm.index - 30), mm.index + 40).replace(/\s+/g, ' ')}...`); }
   for (const f of a.forbiddenClaims) if (f && claimRe(f).test(text)) err(`${w}: forbiddenClaim "${claimLabel(f)}" present`);
+  if (a.slug === 'film1900') {
+    if (CANON.forbidden || CANON.claims) { try { for (const m of canonErrors(CANON, text, loc, 'web')) err(`${w}: ${m}`); } catch (e) { if (!(e instanceof CanonError)) throw e; err(`${w}: canon: ${e.message}`); } }
+    else if (loc === 'en') warns.push('film1900: canon not loaded (pass --forbidden / --claims) - names are checked only through apps.json forbiddenClaims');
+  }
   if (/<[a-z][^>]*>/i.test(text.replace(/\\"/g, ''))) warns.push(`${w}: copy contains HTML-like tags (will be escaped)`);
   return words;
 }

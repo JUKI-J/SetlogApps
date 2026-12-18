@@ -1,7 +1,10 @@
 // Check one i18n copy file against the same wording and length rules build.mjs applies, without generating anything.
-// usage: node scripts/check-copy.mjs <slug> <locale> [<locale> ...]
+// usage: node scripts/check-copy.mjs [--forbidden <forbidden-names.json>] [--claims <false-claims.json>] <slug> <locale> [<locale> ...]
+//   --forbidden / --claims: film1900 canon files (see film1900-canon.mjs). Without them the checks are exactly as before.
+//   A path that is missing or malformed fails the run; it is never skipped.
 import fs from 'node:fs';
 import { claimRe, claimLabel } from './claims.mjs';
+import { canonFromArgs, canonErrors, CanonError } from './film1900-canon.mjs';
 
 const src = fs.readFileSync(new URL('./build.mjs', import.meta.url), 'utf8');
 const from = src.indexOf('const FREE_SRC');
@@ -11,13 +14,23 @@ const { FREE_RE, PRICE_RE, PRICING_MODEL_RE } = new Function(src.slice(from, to)
 
 const CJK = new Set(['ja', 'zh-hans', 'zh-hant']);
 const SHORT = new Set(['ko', 'ja', 'zh-hans', 'zh-hant']);
-const [slug, ...locs] = process.argv.slice(2);
+let canon;
+try { canon = canonFromArgs(process.argv.slice(2)); } catch (e) { if (e instanceof CanonError) { console.log(`canon: FAIL ${e.message}`); process.exit(1); } throw e; }
+const [slug, ...locs] = canon.rest;
 const app = JSON.parse(fs.readFileSync('data/apps.json', 'utf8')).apps.find((a) => a.slug === slug);
 const UI = JSON.parse(fs.readFileSync('data/i18n/_ui.json', 'utf8'));
 const en = JSON.parse(fs.readFileSync(`data/i18n/${slug}.en.json`, 'utf8'));
 const shape = (v) => (Array.isArray(v) ? v.map(shape) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).map((k) => [k, shape(v[k])])) : typeof v);
 
 let bad = 0;
+if (canon.forbidden) {   // apps.json is part of the web scope: scan the film1900 entry once (forbiddenClaims itself is a list of names, so it is excluded)
+  if (slug === 'film1900') {
+    const { forbiddenClaims, ...rest } = app;
+    const ids = [...new Set(canon.forbidden.hits(JSON.stringify(rest), 'web', null).map((h) => h.id))];
+    console.log(`apps.json(${slug}): ${ids.length ? 'FAIL' : 'ok'}`);
+    if (ids.length) { console.log(`  - forbidden name [${ids.join(',')}]`); bad++; }
+  }
+}
 for (const loc of locs) {
   const errs = [];
   let c;
@@ -47,6 +60,10 @@ for (const loc of locs) {
     if (m) errs.push(`${name} wording "${m[0]}" in ...${all.slice(Math.max(0, m.index - 30), m.index + 40).replace(/\s+/g, ' ')}...`);
   }
   for (const f of app.forbiddenClaims) if (claimRe(f).test(all)) errs.push(`forbiddenClaim "${claimLabel(f)}"`);
+  if (canon.forbidden || canon.claims) {
+    try { errs.push(...canonErrors(canon, all, loc, 'web')); } catch (e) { if (!(e instanceof CanonError)) throw e; errs.push(`canon: ${e.message}`); }
+    if (canon.claims && !canon.claims.hasRules(loc)) console.log(`${loc}: note - false-claims.json has no patterns for this language yet (claims not checked)`);
+  }
   console.log(`${loc}: ${errs.length ? 'FAIL' : 'ok'} (${words} words, title ${c.title.length}, description ${d})`);
   for (const e of errs) console.log('  - ' + e);
   if (errs.length) bad++;
