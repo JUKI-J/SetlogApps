@@ -1,38 +1,38 @@
 {
   "locale": "tr",
   "title": "Mac'te MKV'yi altyazıyla oynatın - Mac için slplayer",
-  "description": "Mac'te MKV dosyalarını codec paketi kurmadan oynatın. slplayer, macOS'in medya motorunu kullanır; çift altyazı ve 0,1 sn senkron sunar, hesap gerekmez.",
+  "description": "Mac, iPhone ve iPad'de MKV'yi codec paketi olmadan oynatın. slplayer yerleşik medya motorunu kullanır; çift altyazı ve 0,1 sn senkron sunar, hesap istemez.",
   "h1": "Mac'te MKV dosyalarını oynatın",
   "tagline": "MKV, MP4 ve MOV için altyazıların sorunsuz çalıştığı hafif bir video oynatıcı",
   "summary": [
-    "slplayer, MKV, MP4, M4V, MOV ve MPEG-TS dosyalarını açıp macOS'e yerleşik medya motoruyla oynatan bir Mac video oynatıcısıdır.",
-    "Mac'te MKV nasıl açılır diye arayanlar, altyazıları bozuk karakterlerle görünenler ve iki dilli bölümler izleyip ses parçasını seçmek isteyenler için tasarlandı.",
-    "Codec paketi ya da kendi kod çözücüsünü eklemez, bu yüzden pili yormaz ve hiçbir hesap istemez."
+    "slplayer; Mac, iPhone ve iPad için bir video oynatıcıdır. MKV, MP4, M4V ve MOV dosyalarını, Mac'te ayrıca MPEG-TS dosyalarını açar ve macOS ile iOS'e yerleşik medya motoruyla oynatır.",
+    "Mac'te MKV nasıl açılır diye arayanlar, altyazıları bozuk karakterlerle görünenler ve iki dilli MP4 ya da MOV dosyalarında ses parçasını seçmek isteyenler için tasarlandı.",
+    "Codec paketi ya da kendi kod çözücüsünü eklemez, bu yüzden Mac'in pilini yormaz ve hiçbir hesap istemez."
   ],
   "overview": [
     "QuickTime Player çoğu zaman MKV dosyalarını açmaz. Bunun nedeni, MKV'nin bir kapsayıcı, yani bir tür kutu olmasıdır. Mac'in dosyayı çözüp çözemeyeceğini içindeki video ve ses codec'leri belirler. slplayer MKV kapsayıcısını açar ve akışları macOS'e devreder; böylece H.264 ya da HEVC videolu, AAC, AC-3, E-AC-3 veya FLAC gibi yaygın sesli dosyalar ek yazılım olmadan oynar.",
-    "İster Mac için bir MKV oynatıcı arıyor olun ister yalnızca ağır gelmeyen bir Mac video oynatıcı, kullanımı basittir. Bir dosyayı pencereye sürükleyin, Finder'dan açın ya da birkaç dosyayı birden bırakıp bir sıra oluşturun. SRT, VTT ve SMI altyazılar videoyla birlikte yüklenir, iki altyazı parçası aynı anda gösterilebilir ve hangi ses parçasını dinleyeceğinizi siz seçersiniz. Her şey Mac'inizde çalışır ve uygulama kendiliğinden hiçbir ağ isteği göndermez."
+    "İster Mac için bir MKV oynatıcı arıyor olun ister yalnızca ağır gelmeyen bir Mac video oynatıcı, kullanımı basittir. Bir dosyayı pencereye sürükleyin, Finder'dan açın ya da birkaç dosyayı birden bırakıp bir sıra oluşturun. iPhone ve iPad'de videoları Dosyalar uygulamasından açın veya başka bir uygulamadan slplayer'a gönderin. SRT, VTT ve SMI altyazılar desteklenir, iki altyazı parçası aynı anda gösterilebilir ve MP4 ile MOV dosyalarında hangi ses parçasını dinleyeceğinizi siz seçersiniz. Her şey cihazınızda çalışır ve uygulama kendiliğinden hiçbir ağ isteği göndermez."
   ],
   "features": [
     {
       "h": "MKV ve diğer kapsayıcılar, codec paketi olmadan",
-      "p": "MKV, MP4, M4V, MOV ve MPEG-TS doğrudan açılır. 10 bit ve HDR10 dahil H.264 ve HEVC ile AAC, AC-3, E-AC-3 ve FLAC desteklenir. HDR, Resim İçinde Resim ve enerji verimliliği doğrudan macOS'ten gelir."
+      "p": "MKV, MP4, M4V ve MOV doğrudan açılır; Mac'te MPEG-TS de açılır. 10 bit HEVC ve HDR10 dahil H.264 ve HEVC ile AAC, AC-3, E-AC-3 ve FLAC desteklenir. Mac'te HDR, Resim İçinde Resim ve enerji verimliliği doğrudan macOS'ten gelir."
     },
     {
       "h": "SRT, VTT ve SMI altyazılar",
-      "p": "Altyazı dosyaları videoyla birlikte yüklenir. EUC-KR ile kaydedilmiş Korece SMI dosyaları otomatik olarak algılanır, bu yüzden anlamsız karakterlere dönüşmez. İki altyazı parçasını aynı anda gösterebilir, zamanlamayı 0,1 saniyelik adımlarla kaydırabilirsiniz ve senkron her dosya için ayrı hatırlanır."
+      "p": "Mac'te altyazı dosyaları videoyla birlikte yüklenir; iPhone ve iPad'de dosyayı kendiniz seçebilirsiniz. EUC-KR ile kaydedilmiş Korece SMI dosyaları otomatik olarak algılanır, bu yüzden anlamsız karakterlere dönüşmez. İki altyazı parçasını aynı anda gösterebilir ve zamanlamayı 0,1 saniyelik adımlarla kaydırabilirsiniz. Pro ile senkron her dosya için ayrı hatırlanır."
     },
     {
       "h": "Ses parçaları ve oynatma hızı",
-      "p": "İki dil içeren bölümlerde istediğiniz ses parçasını seçin. Oynatma hızı 0,1 adımlarla 0,5x ile 2,0x arasında ayarlanır ve her işlemin bir klavye kısayolu vardır."
+      "p": "İki dil içeren MP4 ve MOV dosyalarında istediğiniz ses parçasını seçin. Oynatma hızı 0,1 adımlarla 0,5x ile 2,0x arasında ayarlanır ve Mac'te her işlemin bir klavye kısayolu vardır."
     },
     {
       "h": "Oynatma listeleri ve kaldığınız yerden devam",
-      "p": "Birkaç dosyayı bırakıp bir sıra oluşturun, oynatma listelerini klasörlerle düzenleyin, son öğeleri yeniden açın ve kaldığınız yerden devam edin."
+      "p": "Birkaç dosyayı birden açıp bir sıra oluşturun, oynatma listelerini klasörlerle düzenleyin, son öğeleri yeniden açın ve kaldığınız yerden devam edin."
     },
     {
       "h": "Daha fazlasını isteyenler için Pro",
-      "p": "MKV ve altyazılardan hız ayarına ve oynatma listelerine kadar günlük oynatma Pro olmadan çalışır. slplayer Pro; dört videoya kadar bölünmüş ekran, Resim İçinde Resim, menü çubuğunda mini oynatıcı, A-B döngüsü ve uyku zamanlayıcısı ekler."
+      "p": "MKV ve altyazılardan hız ayarına ve oynatma listelerine kadar günlük oynatma Pro olmadan çalışır. slplayer Pro; Resim İçinde Resim, A-B döngüsü ve uyku zamanlayıcısı, Mac'te ayrıca dört videoya kadar bölünmüş ekran ve menü çubuğunda mini oynatıcı ekler."
     }
   ],
   "screenshots": [
@@ -68,11 +68,11 @@
   "specs": [
     {
       "k": "Gereksinimler",
-      "v": "macOS 14 veya sonrası yüklü Mac"
+      "v": "macOS 14 veya sonrası yüklü Mac; iOS 18 / iPadOS 18 veya sonrası yüklü iPhone ya da iPad"
     },
     {
       "k": "Kapsayıcılar",
-      "v": "MKV, MP4, M4V, MOV, MPEG-TS"
+      "v": "MKV, MP4, M4V, MOV; Mac'te ayrıca MPEG-TS"
     },
     {
       "k": "Video ve ses",
@@ -88,7 +88,7 @@
     },
     {
       "k": "Uygulama dilleri",
-      "v": "12, uygulama içinden değiştirilebilir"
+      "v": "12; Mac'te uygulama içinden değiştirilebilir"
     },
     {
       "k": "Gizlilik",
@@ -96,14 +96,15 @@
     },
     {
       "k": "Pro (isteğe bağlı)",
-      "v": "Bölünmüş ekran, Resim İçinde Resim, A-B döngüsü"
+      "v": "Resim İçinde Resim, A-B döngüsü, bölünmüş ekran (Mac)"
     }
   ],
   "limits": [
-    "slplayer yalnızca Mac'inizin desteklediği biçimleri oynatır. Bir dosyanın sesini macOS çözemezse video sessiz oynar ve oynatma başlarken bir bildirim görünür.",
+    "slplayer yalnızca cihazınızın desteklediği biçimleri oynatır. Sistem bir dosyanın sesini çözemezse video sessiz oynar ve oynatma başlarken bir bildirim görünür.",
     "Disklerdeki resim altyazılar gibi görüntü tabanlı altyazılar gösterilmez. Açılamayan dosyalarda hata mesajı görünür.",
     "Belgelenen altyazı biçimleri SRT, VTT ve SMI'dır; diğer biçimler garanti edilmez.",
-    "Yalnızca Mac için bir uygulamadır. Bölünmüş ekran, Resim İçinde Resim, A-B döngüsü ve diğer ekstralar isteğe bağlı slplayer Pro'nun parçasıdır."
+    "iPhone ve iPad'de H.264 videoların 8 bit olması gerekir ve Resim İçinde Resim açıkken altyazılar uygulamada kalır.",
+    "Bölünmüş ekran, menü çubuğundaki mini oynatıcı ve MPEG-TS dosyaları yalnızca Mac içindir. Bölünmüş ekran, Resim İçinde Resim, A-B döngüsü ve diğer ekstralar isteğe bağlı slplayer Pro'nun parçasıdır."
   ],
   "faq": [
     {
@@ -111,8 +112,12 @@
       "a": "MKV yalnızca bir kapsayıcı olduğu için QuickTime Player çoğu zaman açamaz. Dosyayı slplayer penceresine sürükleyerek ya da Finder'da seçerek açın. İçindeki video ve ses H.264, HEVC, AAC veya AC-3 gibi macOS'in desteklediği codec'leri kullanıyorsa oynar."
     },
     {
+      "q": "slplayer iPhone ve iPad'de çalışır mı?",
+      "a": "Evet, iOS 18 ya da iPadOS 18 ve sonrasında çalışır. MKV, MP4, M4V ve MOV dosyalarını Dosyalar uygulamasından açın veya başka bir uygulamadan slplayer'a gönderin. Bölünmüş ekran, menü çubuğundaki mini oynatıcı ve MPEG-TS dosyaları yalnızca Mac içindir."
+    },
+    {
       "q": "MKV neden sessiz oynuyor?",
-      "a": "Dosyadaki ses codec'i Mac'inizin çözebildiği bir codec değildir. slplayer yalnızca macOS'in desteklediği biçimleri oynattığı için bu durumda videoyu oynatır ve oynatma başlarken bir bildirim gösterir."
+      "a": "Dosyadaki ses codec'i cihazınızın çözebildiği bir codec değildir. slplayer yalnızca sistemin desteklediği biçimleri oynattığı için bu durumda videoyu oynatır ve oynatma başlarken bir bildirim gösterir."
     },
     {
       "q": "slplayer ASS ya da resim altyazıları destekliyor mu?",
@@ -124,11 +129,11 @@
     },
     {
       "q": "slplayer Pro neler ekler?",
-      "a": "slplayer Pro isteğe bağlıdır. Dört videoya kadar bölünmüş ekran, Resim İçinde Resim, menü çubuğunda mini oynatıcı, A-B döngüsü ve uyku zamanlayıcısı ekler. Temel oynatma Pro olmadan da aynı şekilde çalışır."
+      "a": "slplayer Pro isteğe bağlıdır. Resim İçinde Resim, A-B döngüsü ve uyku zamanlayıcısı, Mac'te ayrıca dört videoya kadar bölünmüş ekran ve menü çubuğunda mini oynatıcı ekler. Temel oynatma Pro olmadan da aynı şekilde çalışır."
     }
   ],
   "card": {
-    "tagline": "macOS medya motoruyla Mac'te MKV'yi altyazıyla oynatır",
+    "tagline": "Mac, iPhone ve iPad'de MKV'yi altyazıyla oynatır, yerleşik medya motorunu kullanır",
     "features": [
       "MKV, MP4, MOV, codec paketi olmadan",
       "SRT, VTT, SMI ve çift altyazı",
@@ -138,8 +143,8 @@
   "landing": {
     "hero": {
       "category": "video oynatıcı",
-      "h1": "Mac için en iyi hafif video oynatıcı.",
-      "sub": "macOS'e yerleşik medya motoruyla MKV'yi açar, altyazılarınızı doğru gösterir.",
+      "h1": "Mac, iPhone ve iPad için en iyi hafif video oynatıcı.",
+      "sub": "macOS ve iOS'e yerleşik medya motoruyla MKV'yi açar, altyazılarınızı doğru gösterir.",
       "shots": [
         "01"
       ]
@@ -147,37 +152,37 @@
     "pillars": [
       {
         "title": "MKV açar.",
-        "text": "MKV, MP4, M4V, MOV ve MPEG-TS doğrudan açılır. Kurulacak bir codec paketi yoktur."
+        "text": "MKV, MP4, M4V ve MOV doğrudan açılır, Mac'te MPEG-TS de açılır. Kurulacak bir codec paketi yoktur."
       },
       {
         "title": "Okunan altyazılar.",
-        "text": "SRT, VTT ve SMI altyazılar videoyla birlikte yüklenir. EUC-KR ile kaydedilmiş Korece SMI dosyaları otomatik algılanır, asla anlamsız karakterlere dönüşmez."
+        "text": "SRT, VTT ve SMI altyazılar desteklenir. EUC-KR ile kaydedilmiş Korece SMI dosyaları otomatik algılanır, asla anlamsız karakterlere dönüşmez."
       },
       {
         "title": "Pili yormaz.",
-        "text": "slplayer kendi kod çözücüsünü içermez. Oynatmayı macOS üstlenir, bu yüzden pil üzerinde yükü hafiftir."
+        "text": "slplayer kendi kod çözücüsünü içermez. Mac'te oynatmayı macOS üstlenir, bu yüzden pil üzerinde yükü hafiftir."
       }
     ],
     "features": [
       {
         "h2": "Çift altyazı ve senkron tek yerde.",
-        "p": "İki altyazı satırını aynı anda gösterin, senkronu 0,1 saniyelik adımlarla kaydırın ve stili canlı önizlemeyle seçin. Her dosya kendi kaydırma ayarını saklar.",
+        "p": "İki altyazı satırını aynı anda gösterin, senkronu 0,1 saniyelik adımlarla kaydırın ve stili canlı önizlemeyle seçin. Pro ile her dosya kendi kaydırma ayarını saklar.",
         "shot": "06"
       },
       {
         "h2": "Dört video. Tek kontrol seti.",
-        "p": "Bölünmüş ekran dört videoya kadar yan yana oynatır. Resim İçinde Resim ve menü çubuğunda mini oynatıcı da var.",
+        "p": "Mac'te bölünmüş ekran dört videoya kadar yan yana oynatır ve menü çubuğunda bir mini oynatıcı bulunur. Resim İçinde Resim iPhone ve iPad'de de çalışır.",
         "shot": "02"
       },
       {
         "h2": "Kaldığınız yerden devam edin.",
-        "p": "Birkaç dosyayı bırakıp bir sıra oluşturun ve oynatma listelerini klasörlerde tutun. Her video durdurduğunuz yerden devam eder.",
+        "p": "Birkaç dosyayı birden açıp bir sıra oluşturun ve oynatma listelerini klasörlerde tutun. Her video durdurduğunuz yerden devam eder.",
         "shot": "07"
       }
     ],
     "midCta": {
       "h2": "O MKV'yi açmaya hazır mısınız?",
-      "p": "Dosyayı slplayer'a sürükleyin ve oynat'a basın. Önceden ayarlanacak bir şey yok."
+      "p": "Dosyayı slplayer'da açın ve oynat'a basın. Önceden ayarlanacak bir şey yok."
     },
     "closeH2": "Size engel olmayan bir video oynatıcı.",
     "trust": [

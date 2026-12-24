@@ -129,11 +129,13 @@
         "tr": "https://apps.apple.com/app/apple-store/id6811089277?pt=118586419&ct=web-slplayer-tr&mt=8"
       },
       "playUrl": null,
-      "storeKind": "mac",
+      "storeKind": "ios",
       "platforms": [
-        "macOS"
+        "macOS",
+        "iPhone",
+        "iPad"
       ],
-      "updated": "2026-10-25",
+      "updated": "2026-12-25",
       "slug": "slplayer",
       "name": "slplayer",
       "storeNames": {
@@ -143,7 +145,7 @@
       },
       "appStoreId": "6811089277",
       "heroOrientation": "landscape",
-      "minOS": "macOS 14",
+      "minOS": "macOS 14, iOS 18",
       "category": "Photo & Video",
       "locales": [
         "en",
@@ -226,13 +228,11 @@
         "Netzwerkfreigabe",
         "네트워크 드라이브",
         "네트워크 공유",
-        "iPhone app",
-        "iOS app",
         "DTS support",
         "TrueHD support"
       ],
       "site": {
-        "supportLabel": "slplayer · macOS",
+        "supportLabel": "slplayer · Mac·iPhone·iPad",
         "supportHref": "https://apps.apple.com/app/apple-store/id6811089277?pt=118586419&ct=web-slplayer-support&mt=8",
         "privacyName": "slplayer",
         "privacyLangs": [
@@ -242,11 +242,11 @@
         "about": {
           "en": {
             "name": "slplayer",
-            "text": "A lightweight macOS video player that opens MKV and SRT/SMI subtitles out of the box, with dual subtitles and sync adjustment"
+            "text": "A lightweight video player for Mac, iPhone and iPad that opens MKV and SRT/SMI subtitles out of the box, with dual subtitles and sync adjustment"
           },
           "ko": {
             "name": "slplayer",
-            "text": "MKV와 SRT·SMI 자막이 그냥 열리고 이중 자막·싱크 조정을 지원하는 가벼운 macOS 동영상 플레이어"
+            "text": "MKV와 SRT·SMI 자막이 그냥 열리고 이중 자막·싱크 조정을 지원하는 가벼운 Mac·iPhone·iPad용 동영상 플레이어"
           }
         }
       }

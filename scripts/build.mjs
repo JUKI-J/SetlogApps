@@ -440,8 +440,9 @@ function renderLanding(a, loc, c, ui, ctx) {
   const appName = a.name;
   const tf = (t) => t.replace('{app}', appName).replace('{cat}', cap(h.category)).replace('{for}', phrase);
   let title = tf(ui.titleFmt);
-  if (title.length > 60) title = tf(ui.titleFmt.replace(/\s?\{for\}\s?/, ' ').replace(/\s+/g, ' ')); // drop the platform tail when too long
+  if (title.length > 60) title = tf(ui.titleFmt.replace(/\s?\(?\{for\}\)?\s?/, ' ').replace(/\s+/g, ' ')); // drop the platform tail when too long
   if (title.length > 60) warns.push(`${a.slug}/${loc}: landing title ${title.length} chars > 60`);
+  if (/\(\s*\)|（\s*）|\[\s*\]/.test(title)) err(`${a.slug}/${loc}: landing title has empty brackets: ${title}`);
   const altOf = (nn, fb) => ((c.screenshots || []).find((x) => x.src.endsWith(`/${nn}.webp`)) || {}).alt || fb;
   const port = a.heroOrientation === 'portrait';
   const [iw0, ih0] = port ? [420, 909] : [1000, 625];

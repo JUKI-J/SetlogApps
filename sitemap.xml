@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://setlog.net/</loc><lastmod>2026-10-12</lastmod></url>
-  <url><loc>https://setlog.net/about</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://setlog.net/about</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://setlog.net/contact</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://setlog.net/de/guides/play-mkv-on-mac</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://setlog.net/en/guides/play-mkv-on-mac</loc><lastmod>2026-12-24</lastmod></url>
@@ -34,6 +34,6 @@
   <url><loc>https://setlog.net/guides/zipda</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://setlog.net/lawnlawn/odds</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://setlog.net/privacy</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://setlog.net/support</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://setlog.net/support</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://setlog.net/terms</loc><lastmod>2026-10-07</lastmod></url>
 </urlset>

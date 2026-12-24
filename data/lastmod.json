@@ -1,503 +1,503 @@
 {
  "https://apps.setlog.net/": {
-  "hash": "92ce608e0137360dfc617da2a1d4d7c48f3896a4",
-  "date": "2026-12-13"
+  "hash": "f27f7e9c701a6c872aa723494688684a29ed4155",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/": {
-  "hash": "7636d6ea0fb3f4126db2ed109094801579f69f66",
-  "date": "2026-12-13"
+  "hash": "394e5ba551cceab7cdcfa54411da6b5156bba788",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/de/": {
-  "hash": "8dd6aa9ed530f91bfa1ab3aaa853526c3d31279c",
-  "date": "2026-12-13"
+  "hash": "e565db382a26ed565f376640f8abd44b29c5e76a",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/es/": {
-  "hash": "ac7d6cd8f2ec3bad5835affd6d66275fa4ee7ca9",
-  "date": "2026-12-13"
+  "hash": "ff7fcf89d18cb8fdb41d2aa11c11c2c579f8d7bc",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/fr/": {
-  "hash": "980397cf9143cc327af5f84bf188112d5fec56a5",
-  "date": "2026-12-13"
+  "hash": "3a427e62ba562a4559d72adfeeaa2ef2741173d4",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/it/": {
-  "hash": "26415bd54b3be5456f5f7a88c1e9118d6c09e76e",
-  "date": "2026-12-13"
+  "hash": "30a465b8eeaa4ec26a67601b9bdb763cfdc90909",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/ja/": {
-  "hash": "f921c61fe98183f0002f33d85360848a9f4069da",
-  "date": "2026-12-13"
+  "hash": "b80aa47e58fbae3541b4226ff6e8810bc6824c5d",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/ko/": {
-  "hash": "a9716f9a0566e7032855973a0396d369177f326b",
-  "date": "2026-12-13"
+  "hash": "fa5c4ff1c7318cd0491e828df711cba56ea472b0",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/pt-br/": {
-  "hash": "b1c67287928a110d4206b2bc9a62a9f2709548aa",
-  "date": "2026-12-13"
+  "hash": "b24a945378c0cd111312f3d47aa2ed73ab2fcaff",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/ru/": {
-  "hash": "60629d71b5005d850f33e56c0a585f212eb965d3",
-  "date": "2026-12-13"
+  "hash": "ed448ef0db40117d33bd79f82060cceb75686b9e",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/tr/": {
-  "hash": "a96b3e3413f985b4c2c9ea044dac5cb8ecefa6d1",
-  "date": "2026-12-13"
+  "hash": "76ae75441e08c577e7a91b9a4dffd583f9a8a080",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/zh-hans/": {
-  "hash": "13dc325cc6ad1d82ee5fa99ff1c9b2dfc7ff9293",
-  "date": "2026-12-13"
+  "hash": "608eae0dd5efc01d79311d7e5adcaccd60f1dd95",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/belvue/zh-hant/": {
-  "hash": "74122e9478fc6bfcc92b92b0fcbeb35357d4de3e",
-  "date": "2026-12-13"
+  "hash": "cc3bd5db93c704d2829a110b44dc3b93fb704a95",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/": {
-  "hash": "eefd3a515141a90daaa556def63dcb9883a02d68",
-  "date": "2026-12-13"
+  "hash": "bfe5758a26d7e2eb611c6424bf16f797bf4a54f0",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/de/": {
-  "hash": "10af403a651962ce34603803a4e9fb374a340a2d",
-  "date": "2026-12-13"
+  "hash": "1236f7019d433cb735ea6b8ccd44891708db6851",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/es/": {
-  "hash": "9d24b573b0ce7932a3a101871a32df6fcf51de86",
-  "date": "2026-12-13"
+  "hash": "13bd3c197472d28c476a8eb61d25c0d9a332db3f",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/fr/": {
-  "hash": "a931808032a8e9a58d721f6c158ed32204fb429d",
-  "date": "2026-12-13"
+  "hash": "391d2731840c9308365a53bdc8af787b4aa1ad9e",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/it/": {
-  "hash": "d88118d4849256a98bc2f8b9cd6db9090bb8a76c",
-  "date": "2026-12-13"
+  "hash": "344fd1c019ce578f9147f2304cb2b692a2545a25",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/ja/": {
-  "hash": "39fab8a1bcde31ecc237ada653cb2d06e7855d6d",
-  "date": "2026-12-13"
+  "hash": "1f636ecfbc4da77202ac99c23a5f3a1466f236a5",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/ko/": {
-  "hash": "d896951f482b7a55faba57649872e565b668a91f",
-  "date": "2026-12-13"
+  "hash": "77f49e564c075d93dd39489183dd7f561e205d07",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/pt-br/": {
-  "hash": "6cffeaf42d6b5c8d1d9ff589b66d658994b7b646",
-  "date": "2026-12-13"
+  "hash": "4d4819012dfd09ca8c0189e893185bf9d8df2e15",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/ru/": {
-  "hash": "70177a2f551370692c2b04c630cf608171ba9617",
-  "date": "2026-12-13"
+  "hash": "c55c8dd185a1cdf38d32ccf8070f641a3453f863",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/tr/": {
-  "hash": "0d2410046a40883376350553aa82a03161efd844",
-  "date": "2026-12-13"
+  "hash": "eec75c339c33456fb71257a265c94da8089596d4",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/zh-hans/": {
-  "hash": "5deb4caa2d8ce2d32bc9738215877a0a4348282e",
-  "date": "2026-12-13"
+  "hash": "1f147fa80b5ab1fd49fa5020b2dca2d6d9e33619",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/charcoalplayer/zh-hant/": {
-  "hash": "f560240f4bedbc9841116451e8f78594f293629e",
-  "date": "2026-12-13"
+  "hash": "8b7e454a1469e508c3d7a6d409dd65792b21a0cd",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/": {
-  "hash": "4f32b2db972b565718d5a857af330e4f17d71e0b",
-  "date": "2026-12-13"
+  "hash": "0dae710c41f34e074c95f2a7c27aef0acc62ebba",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/de/": {
-  "hash": "ca730bf351ff4be6862b543aed899885be6beb97",
-  "date": "2026-12-13"
+  "hash": "002c29c8c094507f49e034d980fe999213d23038",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/es/": {
-  "hash": "763cfd850fe5ff067861cc67b4eab82a9a7c2996",
-  "date": "2026-12-13"
+  "hash": "cf87bb9ec926734b36b2c1b790df65620853b8bf",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/fr/": {
-  "hash": "701d2024b655a74376d1f3f0753cc38b9a4695c5",
-  "date": "2026-12-13"
+  "hash": "1067ecf3b0ded38aa15e6d4ca3392a46cf670c94",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/it/": {
-  "hash": "352a4f63148b23b7d079764502f499dc953570c5",
-  "date": "2026-12-13"
+  "hash": "3720abb50bc5486a63bbe999c26aea6260e72214",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/ja/": {
-  "hash": "18c36a4e484eb706df5360643bb0913e6e977c30",
-  "date": "2026-12-13"
+  "hash": "22b09e442bbc84bb141f6ad2c0808058288548ae",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/ko/": {
-  "hash": "fe66b191dc3349bbe17ae01bf1d99ac32eed4e61",
-  "date": "2026-12-13"
+  "hash": "889b607561e67a41b9509204a0f584e56c5f9208",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/pt-br/": {
-  "hash": "59ec869dcd06016232316b905e00606dde3c131f",
-  "date": "2026-12-13"
+  "hash": "2f2760c88696d1844cf0987f475bb93f8c68c67a",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/ru/": {
-  "hash": "99a69610dfea9935aed7787a57ab2d55674e3068",
-  "date": "2026-12-13"
+  "hash": "12cc31a4193dda394fd8b417e2f0871ea0f0d396",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/tr/": {
-  "hash": "4612234fcac9cf412cde653967f30a7c778ebb62",
-  "date": "2026-12-13"
+  "hash": "015d4e59dca6756131f967b32631754a3399fda4",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/zh-hans/": {
-  "hash": "3b5fe37fd6b1252cb68de4611e00968d2b9af684",
-  "date": "2026-12-13"
+  "hash": "5507c6209acbbf365907ee8e5043f09ed12e5b30",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/film1900/zh-hant/": {
-  "hash": "9c162a1ef1396908fd5a9413dbc5d35feb035c46",
-  "date": "2026-12-13"
+  "hash": "510f1504c0d02e665e7863bfe0546ebba4d771f5",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/": {
-  "hash": "a6d5a29f63d215daee984f1504b4c1c10a514443",
-  "date": "2026-12-13"
+  "hash": "d7bf66bd2935ebab17922bed87c481d48805a3a7",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/de/": {
-  "hash": "4b6c9f71dfae6c5de1573408e5feff8034cfdd60",
-  "date": "2026-12-13"
+  "hash": "5e3f8b867033ef5f320e38ece907c61d9b0a6ba9",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/es/": {
-  "hash": "85d008c863f4884ba938a9daeae7e637864d2086",
-  "date": "2026-12-13"
+  "hash": "9b01b75e2521364f94e804b2c7124980380eeff4",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/fr/": {
-  "hash": "e6663bc7fee74dadb1e0f926f6c89d7156767eba",
-  "date": "2026-12-13"
+  "hash": "a305e2fec50d054383ffc178d4c545125312c071",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/it/": {
-  "hash": "08704ba5b768fedb82ae85896da643dec88cf669",
-  "date": "2026-12-13"
+  "hash": "01e027e55d702d55f1dd1a5d1ef10cc980c6450d",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/ja/": {
-  "hash": "f01e612e59008739537fe611ee0af3549ad8a702",
-  "date": "2026-12-13"
+  "hash": "131216049aec1b2514bf78770fb3eda7c3969b46",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/ko/": {
-  "hash": "05c0f1644a4a9d20c25a38e21f7fe917ce6b636d",
-  "date": "2026-12-13"
+  "hash": "cbca1fb1f502f0df2676f12ad117529e7141811d",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/pt-br/": {
-  "hash": "813948456b4345be2c7f5ec5686c8b789a229464",
-  "date": "2026-12-13"
+  "hash": "eab532954b8343e245d0795a84803bf0027b62c5",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/ru/": {
-  "hash": "4d196315dcb6239c2fcef933c83494be20531ec0",
-  "date": "2026-12-13"
+  "hash": "344e1ba4b448d54d09f0845e18e82fd3bea36d72",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/tr/": {
-  "hash": "8fbe64f5778651cac98295cd587d35aa78e8ef32",
-  "date": "2026-12-13"
+  "hash": "3e051618b294edf8b44b4af44b31432f8730d69d",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/zh-hans/": {
-  "hash": "2fd08725df96ee1886b4245499881fe9972e449c",
-  "date": "2026-12-13"
+  "hash": "be00b6b964914d76b06999d896dc33f3475a7903",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/intervalrunner/zh-hant/": {
-  "hash": "fe479552ca58fd1c9996e9e8285cafb63e06b824",
-  "date": "2026-12-13"
+  "hash": "4f5043c61324f1eed8b5f0820ff0f9be34fee83d",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/ko/": {
-  "hash": "ad3f2049fdec3316b9055e4522bd618a15e60fec",
-  "date": "2026-12-13"
+  "hash": "755217a3ae7b8c617c7243900696510344f16a2c",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/": {
-  "hash": "ab478964c5fa79075d91ba1d0f2914a9e739f62a",
-  "date": "2026-12-13"
+  "hash": "89523a7c34e866b0cc70e53827558eef50c960f4",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/de/": {
-  "hash": "57977e9b1f518022e85e13e153969b77bb9801b9",
-  "date": "2026-12-13"
+  "hash": "4ac7143bc53587b4ab82aede7349bdece4ebdcb7",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/es/": {
-  "hash": "65e3ddded5ca8d26ec6a74512c773fde0edb6334",
-  "date": "2026-12-13"
+  "hash": "c86247665e5adc4519febdbc817eecb2c77f1a45",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/fr/": {
-  "hash": "1e62e3239d4973591d78ae0be43bfe75967b798d",
-  "date": "2026-12-13"
+  "hash": "1960bfd0c285544fd213591b31abd4708b726cd9",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/it/": {
-  "hash": "9a0496d35718114f3ac344989396777bd3c9189d",
-  "date": "2026-12-13"
+  "hash": "286609bdd63b15bdd05adc40716187eb1bab7433",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/ja/": {
-  "hash": "842a45170a47825d63119ddffe5be9264a316dd4",
-  "date": "2026-12-13"
+  "hash": "024ad1bcd65e58075fdb565979b9f284521efc26",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/ko/": {
-  "hash": "82ae4e3c6a8f0534ad75ce378bad3523cb56b67f",
-  "date": "2026-12-13"
+  "hash": "e47930eb4cf5ea9b063688d9b932a0e83115d0d3",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/pt-br/": {
-  "hash": "c03bdda37bcac01172fe3f94748d955de4ba0662",
-  "date": "2026-12-13"
+  "hash": "66a97baa53b0d7e35b6b67d045c542460e75cdbe",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/ru/": {
-  "hash": "e52694605652f68df9522d893443f3e372d9927d",
-  "date": "2026-12-13"
+  "hash": "700eb410215a41047c06ee95934b08f8fef24e16",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/tr/": {
-  "hash": "aea7c45a9d0f620aa48ce8b2c9719d16f9ef7452",
-  "date": "2026-12-13"
+  "hash": "01ba42fa7eb9d73861b151e53e58569da8d5f971",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/zh-hans/": {
-  "hash": "017420c6e1bd3f25cf7478170ed25419180877df",
-  "date": "2026-12-13"
+  "hash": "4a0e4e7db0a9a010e4b6e5f56125d64be6efc7b8",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/laplync/zh-hant/": {
-  "hash": "43dea8428a79917fea8b3692f102417f8f32b1b5",
-  "date": "2026-12-13"
+  "hash": "7c63e4bbfcc2cb7319046dee58602a7e93f7b2a6",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/lunchlog/": {
-  "hash": "c4194da07a6197bf9f2efa316f258c9746d7193e",
-  "date": "2026-12-13"
+  "hash": "fb0f554c62b1eed3bd2560131b4ecdfa9ddfc517",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/": {
-  "hash": "c688e93c822241e94e201af623d781d95bffb166",
-  "date": "2026-12-13"
+  "hash": "30342c7eefd60f6b6657948f3a8d7f4de662d0e3",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/de/": {
-  "hash": "07a0572abf0976a6f9f687225b8ce39cc0a51f3e",
-  "date": "2026-12-13"
+  "hash": "a8eee5e658e1a067d5271803d4c5562c97077489",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/es/": {
-  "hash": "2132039c6054a9394feb6281b8c5e5784918665d",
-  "date": "2026-12-13"
+  "hash": "c634a0dc78c718dae3ff0e97f127f75ec24cf21f",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/fr/": {
-  "hash": "f6c1f3710f967f26cb6fc58cc820e4d8721cfa88",
-  "date": "2026-12-13"
+  "hash": "af04435cb94ca2ed21e98638d6565d231ca2fa4a",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/it/": {
-  "hash": "be08d7c70362fe89cef53e0a25169f007d570e3e",
-  "date": "2026-12-13"
+  "hash": "1297994aef57506c27c887d2817db21e648aafc2",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/ja/": {
-  "hash": "7fc3cacadf13eedaa7deea360fc3f60904569efb",
-  "date": "2026-12-13"
+  "hash": "5b6362aa34136931f9827d38dad1b344eb8aa977",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/ko/": {
-  "hash": "6ac4bb05fd00585dcb1f19aacfe54e8985ac6f6e",
-  "date": "2026-12-13"
+  "hash": "9b397fc98e537e0a6ee02909f47a7088c04cc42f",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/pt-br/": {
-  "hash": "657dfb700e2eb6d426f663b5d5d86b99bcaa8461",
-  "date": "2026-12-13"
+  "hash": "90f2b9d7afe8bd6ce439f6cf8faf291544b468b6",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/ru/": {
-  "hash": "160f216f51e4a8475949a1e51da2e78547ab23ed",
-  "date": "2026-12-13"
+  "hash": "0aa4bff3d5b594ea6364df8d27c0cb019297249e",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/tr/": {
-  "hash": "eecdc3b103d3053158bdef4b3c083d58be0124ca",
-  "date": "2026-12-13"
+  "hash": "325d28d34eae4dfcba0e56cd9b0603959ee65887",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/zh-hans/": {
-  "hash": "acdb0f67e5d8fe19dd165954bbcb32f3c3b9df4b",
-  "date": "2026-12-13"
+  "hash": "0e53f798f62c81aeb32bf280f9aeba5a17b8fb90",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/onesync/zh-hant/": {
-  "hash": "d0fd2bd1b9a060ab4848e01f68ff1232c754f3fc",
-  "date": "2026-12-13"
+  "hash": "6cf4fde7db5425a011811b499f0b1fdc6320b5fa",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/": {
-  "hash": "f716b629875cc743debff64eadcde0df1b9a6888",
-  "date": "2026-12-13"
+  "hash": "e61896f7b8f7cb601624af6b2e8a59e2a8af9a1d",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/de/": {
-  "hash": "aaa83a1de8e0be7600cd5cd88c948f36f6173f73",
-  "date": "2026-12-13"
+  "hash": "ce5865e6d5199b6a51ae558257f739f32e478c28",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/es/": {
-  "hash": "c372d2d2dbd775f611d73c44e2586febf738a0c7",
-  "date": "2026-12-13"
+  "hash": "814f53651582063712ac06b367a87b305f328345",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/fr/": {
-  "hash": "c9b5b91f60ecb582889bb54b573fe682f902a391",
-  "date": "2026-12-13"
+  "hash": "1a3823798601d3894429159f60a777955da1cd65",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/it/": {
-  "hash": "06632b79f69015ed9da95c47230f31687405979f",
-  "date": "2026-12-13"
+  "hash": "a183cc351eb151f4b103fb64915f0a3f0e5419ee",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/ja/": {
-  "hash": "ad4cd5dd557c7468fd0bd088a915993149b324e0",
-  "date": "2026-12-13"
+  "hash": "ab37b73d3625345fcb2726a80ff6fc2569086573",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/ko/": {
-  "hash": "a1bf126c75dc49ed699cf5a290254dff59a3fc7d",
-  "date": "2026-12-13"
+  "hash": "beb01fae69da53a8f3e1f0991386e7d0b23d72bd",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/pt-br/": {
-  "hash": "d893a479b312c04add1f903c754213e8d6815bde",
-  "date": "2026-12-13"
+  "hash": "c0f7416b8387b27ded592f3021236a61c8e1979f",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/ru/": {
-  "hash": "f21461002156087ab3d244cdf26a6bf3d76c3e45",
-  "date": "2026-12-13"
+  "hash": "4f53e89ef1c5699e0e90e52993f5b51d21223b68",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/tr/": {
-  "hash": "2c8612ec0a2ebd80adf328084fe5308aa5fe1942",
-  "date": "2026-12-13"
+  "hash": "b0e424d9d40eb29f8acc229a5ea505a1a443fbd5",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/zh-hans/": {
-  "hash": "780f85d9a3b15bb4180640c5dfea3944d5367e9d",
-  "date": "2026-12-13"
+  "hash": "e603409ece8334f1cf4a5cc9b777b81113036d2e",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/runvue/zh-hant/": {
-  "hash": "50c7c7f9f0911ef969d2da3e7fc615db24e6f1dd",
-  "date": "2026-12-13"
+  "hash": "9b4b5f0dc2c19ccdbf627580d2f7e32480551cbb",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/": {
-  "hash": "072440292492367c2b8aff48619841c75b29f0e6",
-  "date": "2026-12-13"
+  "hash": "ff746dddf42c5c670ddee180c0a8f262273669d8",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/de/": {
-  "hash": "a33c75385c24a0616a3cbcbd619390c4d87fc7f4",
-  "date": "2026-12-13"
+  "hash": "406efd9aa5e5383a1811e779589363102998a0ac",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/es/": {
-  "hash": "f959a8b1eb5ef661e31baaa80bc4afb68b4f6c14",
-  "date": "2026-12-13"
+  "hash": "858e825c73bca5d191d987d5ef7d7a887dcf2750",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/fr/": {
-  "hash": "df473410e490e4f731ba8ec2da787c351c87c06f",
-  "date": "2026-12-13"
+  "hash": "466a00a3a86d22eacebe0b3f40d70e3c8601f604",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/it/": {
-  "hash": "6b714032a67fa414d326ad1c2a5a088a3a462f62",
-  "date": "2026-12-13"
+  "hash": "bb3c118aaa49e8a0d7fbf870fc7bd46c9549dd10",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/ja/": {
-  "hash": "ff29f88b5836655bbfb5ece53da2d7a26bbd1b7c",
-  "date": "2026-12-13"
+  "hash": "8c20888c69dcaa1ad55f1d4bdd8bdaac4a35fc56",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/ko/": {
-  "hash": "aaa8fe9596f01ff8b7b7b430b7200ed890afa166",
-  "date": "2026-12-13"
+  "hash": "50240ff8bf6560306762df334551db39ba1f6570",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/pt-br/": {
-  "hash": "1b67d984805338019e86d1103357318de6720079",
-  "date": "2026-12-13"
+  "hash": "a562510203e037bf0d159ea51a2237fca585b4d5",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/ru/": {
-  "hash": "fb59c0a79684a35747c3473dcd8ffaf6c5da28cb",
-  "date": "2026-12-13"
+  "hash": "9e783e4fa7325197e073b66c6627f5a25e5610b9",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/tr/": {
-  "hash": "cd51fe8d85d51fe2016644cb61866388231d87b5",
-  "date": "2026-12-13"
+  "hash": "4d0c60f2d2c6167f02ecc04e6772c19d610a77f3",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/zh-hans/": {
-  "hash": "9fc822392b17cceca5bc7f0fe7f24e5f720fbaeb",
-  "date": "2026-12-13"
+  "hash": "79f205d90bbded25f024fa76025c6491aff2e202",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/slplayer/zh-hant/": {
-  "hash": "1a9fd348e4f5493e1698f8f62b16fbef215d6a51",
-  "date": "2026-12-13"
+  "hash": "e90cd21e0900afe1fe4327ec8ab74431493f8734",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/": {
-  "hash": "0b038bea51ec5ed6510f3239a094fd13bd81d33c",
-  "date": "2026-12-13"
+  "hash": "28579cd693775c8093db7911b67be02fb5e3ac6a",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/de/": {
-  "hash": "983004de4537ba98137fd883ec488f15deb75535",
-  "date": "2026-12-13"
+  "hash": "aa7a0754c31b0846605713cba174c8a4291f0da0",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/es/": {
-  "hash": "4455bb05c65fe7846d4fea3205df0aeda692dfa9",
-  "date": "2026-12-13"
+  "hash": "3fc8dc1e27cc9c1766dd556929fd2dbc10e66802",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/fr/": {
-  "hash": "c25643f320d79b5e7fdaa963ef23ce7561bb0f32",
-  "date": "2026-12-13"
+  "hash": "34a072fde26b89dbe42a32c06d9f0cd0ecd08b91",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/it/": {
-  "hash": "6531474f05c99438385089cbb22e84c71c20f4ef",
-  "date": "2026-12-13"
+  "hash": "75f723366f2f9fe6de95ed1b34a098045f78bfa2",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/ja/": {
-  "hash": "640f0b5efc18bd8c81a3055680969b157ff17174",
-  "date": "2026-12-13"
+  "hash": "75810dc6d0a8cf6305e52f8601af153302cc3bbe",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/ko/": {
-  "hash": "6a93ba9614ed7b80f89b477a56e21865674301b2",
-  "date": "2026-12-13"
+  "hash": "0d687d4925cfa3ecbe78697c7fec9a282a135bd4",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/pt-br/": {
-  "hash": "dbe9a8569fd399864dc56d153bc27e4f32fed359",
-  "date": "2026-12-13"
+  "hash": "2d16f4e64c1ea4a7fc77784eb2592aff46d13cb0",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/ru/": {
-  "hash": "881de9b21b9b5dd73debeb3e3fa87cf87d4d8139",
-  "date": "2026-12-13"
+  "hash": "82360ee27263417d1df50e798e3dca0e0595c566",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/tr/": {
-  "hash": "8df0ecdfbaced49d1fd45348b8ba90bb6c6a3e53",
-  "date": "2026-12-13"
+  "hash": "95d865036d14132cc4711255900040c564015566",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/zh-hans/": {
-  "hash": "97eaf2e8328d57878c9c53909da589a5b7c61465",
-  "date": "2026-12-13"
+  "hash": "125378e883b5a0dc326c7b7158c07eceda5d3058",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/timerlync/zh-hant/": {
-  "hash": "e6e7b8a7befc6d498435e9bf4ea3a92143a69063",
-  "date": "2026-12-13"
+  "hash": "75193bfdacfcb79ac663b4d5f8c01480c219a334",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/": {
-  "hash": "6fb7748101b7f2e012c417605783421180dbe1a6",
-  "date": "2026-12-13"
+  "hash": "4a92d71ebc508463ffccd9e36b1edf4480057266",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/de/": {
-  "hash": "317fdac2ab673ff64fe97ddc701b53c74ecffaee",
-  "date": "2026-12-13"
+  "hash": "2a1ad143234ca2c6b7aed8c0ba016820000875b7",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/es/": {
-  "hash": "65fbc007ed3a25e68fe9ef188bcff91e54fdd77b",
-  "date": "2026-12-13"
+  "hash": "66b72599f68457cebf8a3ef3b35e4deccafad96a",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/fr/": {
-  "hash": "1a5edc680429cbf2a0ae7816984fc697ace3aa91",
-  "date": "2026-12-13"
+  "hash": "6dd107d601a58ee1d8e143bbf22afa961f0a3271",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/it/": {
-  "hash": "ad5ddecfa841e977d4627ce515a742d5a8fc39ee",
-  "date": "2026-12-13"
+  "hash": "4466fb87f3ec28ce5af92aa9100391923d32869c",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/ja/": {
-  "hash": "e30cbda7edba74684c186c2270533f0edcca49bd",
-  "date": "2026-12-13"
+  "hash": "d95a88baf77b53e3ad45d98742d913e722b8e3a4",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/ko/": {
-  "hash": "ee72ac47ae5f8a68d1fcace86c404f46fadb0135",
-  "date": "2026-12-13"
+  "hash": "e8a9a9ee4326358bd3c43a647f940b025e82c2b2",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/pt-br/": {
-  "hash": "0e3ecaa7a48ee7d4ad6050b61420d6379b813c32",
-  "date": "2026-12-13"
+  "hash": "74e59d9f72bb010ab2a70c2153c60f9229304c49",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/ru/": {
-  "hash": "7383bb811c690e0de050edcf17138d24e9d0d1ad",
-  "date": "2026-12-13"
+  "hash": "e68a0d9aef2b317617ded2b690e76cde99516944",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/tr/": {
-  "hash": "740b95152970c41aa16d6159fe9dfdffafc72c37",
-  "date": "2026-12-13"
+  "hash": "ed8f9f7727157e362d780b9650c74d8927e31337",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/zh-hans/": {
-  "hash": "a74bedda8499018de9af2d326e1ceb1f39846e44",
-  "date": "2026-12-13"
+  "hash": "ef99be07950037bcd4c91df991d1d209edc199fe",
+  "date": "2026-12-24"
  },
  "https://apps.setlog.net/zipda/zh-hant/": {
-  "hash": "5749e937fff9fc0a512b2ed06854d09a0c72327d",
-  "date": "2026-12-13"
+  "hash": "ecd6a115e610597382005f4d5d592d4e5e845969",
+  "date": "2026-12-24"
  },
  "https://setlog.net/": {
   "hash": "6bcfe2f75db24f14e90c064d358de8316d949ddd",
   "date": "2026-10-12"
  },
  "https://setlog.net/about": {
-  "hash": "e36fd2737784d99d45d4860db50130b9880cf209",
-  "date": "2026-12-13"
+  "hash": "f1fea3b933c34426d32bfe6962c03a7cbd9c0e67",
+  "date": "2026-12-24"
  },
  "https://setlog.net/contact": {
   "hash": "d2c85711cec29c507e2aada7918b915f522d312b",
@@ -592,7 +592,7 @@
   "date": "2026-10-25"
  },
  "https://setlog.net/guides/slplayer": {
-  "hash": "45b8a0414f1dc97b5ce54179706c1848ee393434",
+  "hash": "10ab2aa96fa477eb2a91bf955375bedab6336204",
   "date": "2026-12-24"
  },
  "https://setlog.net/guides/stem-separation-practice-guide": {
@@ -628,8 +628,8 @@
   "date": "2026-12-23"
  },
  "https://setlog.net/support": {
-  "hash": "428de047b1b5106813236fa9ba0655d3bd5f0646",
-  "date": "2026-12-23"
+  "hash": "7afe3b1782c92dec4a3cf763dd6687831557c96c",
+  "date": "2026-12-24"
  },
  "https://setlog.net/terms": {
   "hash": "5038987b0ceb57513a9bf0906df2b05249eca7fc",
